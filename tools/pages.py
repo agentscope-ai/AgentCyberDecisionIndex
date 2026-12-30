@@ -7,7 +7,7 @@ from zipfile import ZipFile
 
 # Retain approved pins for rollback. Remove revoked versions.
 APPROVED = {
-    "v1.0.0": "fefac505d66618910e942ca9bf3cb78ee655e919fae89608199c7eb5826f101b",
+    "v1.0.0": "1085adc0628c40583ffd3bc6a6f6cfd7a4ca41e891a34d4a90de6c505919c6e8",
 }
 
 
