@@ -1,0 +1,8 @@
+*.json text eol=lf
+
+# Preserve the audited inline script and panel whitespace across platforms.
+website/** text=auto eol=lf
+website/src/**/*.js whitespace=-blank-at-eol,-blank-at-eof
+website/blog/panels/* whitespace=-blank-at-eol,-blank-at-eof
+website/assets/*.woff2 binary
+website/assets/*.webp binary

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use Agent Cyber Decision Index v1.0 or its evaluation toolkit, please cite both this index and the underlying constituent benchmarks listed in THIRD_PARTY_DATASETS.md."
+title: "Agent Cyber Decision Index v1.0"
+type: software
+version: "1.0.0"
+license: Apache-2.0
+repository-code: "https://github.com/agentscope-ai/AgentCyberDecisionIndex"
+url: "https://agentscope-ai.github.io/AgentCyberDecisionIndex/"
+keywords:
+  - ai-agents
+  - agent-security
+  - decision-models
+  - cyber-security
+  - evaluation-index
+authors:
+  - name: "Agent Cyber Decision Index Team"

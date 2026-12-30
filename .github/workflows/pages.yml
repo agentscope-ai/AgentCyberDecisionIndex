@@ -1,0 +1,49 @@
+name: Publish reviewed Pages snapshot
+on:
+  workflow_dispatch:
+    inputs:
+      release:
+        description: Approved website version matching main
+        required: true
+        type: string
+      confirmation:
+        description: Enter PUBLISH to deploy
+        required: true
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+jobs:
+  prepare:
+    if: github.repository == 'agentscope-ai/AgentCyberDecisionIndex' && github.ref == 'refs/heads/main' && inputs.confirmation == 'PUBLISH'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+      - name: Build and verify public pages from this commit
+        env:
+          TAG: ${{ inputs.release }}
+        run: |
+          python3 tools/check_docs.py
+          python3 tools/check_distribution.py --source .
+          python3 website/build.py --release "$TAG" --out _site
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf
+        with:
+          path: _site
+  deploy:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346

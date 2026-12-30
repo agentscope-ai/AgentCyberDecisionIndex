@@ -1,0 +1,8 @@
+{
+  "engine_revision": "example-server-1.0.0",
+  "precision": "bf16",
+  "quantization": "none",
+  "context_window": 32768,
+  "thinking": "off",
+  "decoding": "greedy"
+}

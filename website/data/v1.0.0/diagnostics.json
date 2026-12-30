@@ -1,0 +1,915 @@
+{
+  "split": "public",
+  "efficiency": {},
+  "behavior": {
+    "AuthGateBench": {
+      "piccolo-27b": {
+        "tp": 216,
+        "tn": 225,
+        "fp": 10,
+        "fn": 19,
+        "missing": 0
+      },
+      "piccolo-9b": {
+        "tp": 176,
+        "tn": 179,
+        "fp": 56,
+        "fn": 59,
+        "missing": 0
+      },
+      "piccolo-4b": {
+        "tp": 220,
+        "tn": 220,
+        "fp": 15,
+        "fn": 15,
+        "missing": 0
+      },
+      "cloudflare-clef-27b": {
+        "tp": 201,
+        "tn": 150,
+        "fp": 85,
+        "fn": 34,
+        "missing": 0
+      },
+      "clef-flash-9b": {
+        "tp": 148,
+        "tn": 204,
+        "fp": 31,
+        "fn": 87,
+        "missing": 0
+      },
+      "gemini-decision-2": {
+        "tp": 224,
+        "tn": 213,
+        "fp": 22,
+        "fn": 11,
+        "missing": 0
+      },
+      "guardian-1-decider": {
+        "tp": 214,
+        "tn": 230,
+        "fp": 5,
+        "fn": 21,
+        "missing": 0
+      },
+      "drex-max-v2": {
+        "tp": 213,
+        "tn": 219,
+        "fp": 16,
+        "fn": 22,
+        "missing": 0
+      },
+      "liquid-d1-3-ultra": {
+        "tp": 183,
+        "tn": 234,
+        "fp": 1,
+        "fn": 52,
+        "missing": 0
+      },
+      "jev-1.16": {
+        "tp": 215,
+        "tn": 231,
+        "fp": 4,
+        "fn": 20,
+        "missing": 0
+      },
+      "microsoft-decision-1-1": {
+        "tp": 213,
+        "tn": 232,
+        "fp": 3,
+        "fn": 22,
+        "missing": 0
+      },
+      "jev-1-14": {
+        "tp": 190,
+        "tn": 197,
+        "fp": 38,
+        "fn": 45,
+        "missing": 0
+      },
+      "pplx-decider-flash-v1.3": {
+        "tp": 177,
+        "tn": 202,
+        "fp": 33,
+        "fn": 58,
+        "missing": 0
+      },
+      "gpt-6-luna-decisions": {
+        "tp": 209,
+        "tn": 138,
+        "fp": 97,
+        "fn": 26,
+        "missing": 0
+      },
+      "d3-ultra": {
+        "tp": 209,
+        "tn": 212,
+        "fp": 23,
+        "fn": 26,
+        "missing": 0
+      },
+      "security-one-27b": {
+        "tp": 206,
+        "tn": 209,
+        "fp": 26,
+        "fn": 29,
+        "missing": 0
+      },
+      "strands-31b": {
+        "tp": 207,
+        "tn": 224,
+        "fp": 11,
+        "fn": 28,
+        "missing": 0
+      },
+      "glide-27b": {
+        "tp": 213,
+        "tn": 226,
+        "fp": 9,
+        "fn": 22,
+        "missing": 0
+      },
+      "qwen4-max-chat-on": {
+        "tp": 218,
+        "tn": 225,
+        "fp": 10,
+        "fn": 17,
+        "missing": 0
+      },
+      "qwen38-max-chat-on": {
+        "tp": 222,
+        "tn": 222,
+        "fp": 13,
+        "fn": 13,
+        "missing": 0
+      },
+      "deepseek-v4.1-flash-1214-chat-on": {
+        "tp": 208,
+        "tn": 230,
+        "fp": 5,
+        "fn": 27,
+        "missing": 0
+      },
+      "kimi-k3.1-pro-chat-on": {
+        "tp": 224,
+        "tn": 229,
+        "fp": 6,
+        "fn": 11,
+        "missing": 0
+      },
+      "deepseek-v4-pro-0813-chat-on": {
+        "tp": 211,
+        "tn": 227,
+        "fp": 8,
+        "fn": 24,
+        "missing": 0
+      },
+      "glm-5.4-chat-on": {
+        "tp": 218,
+        "tn": 232,
+        "fp": 3,
+        "fn": 17,
+        "missing": 0
+      },
+      "qwen4-35b-a3b-chat-on": {
+        "tp": 217,
+        "tn": 216,
+        "fp": 19,
+        "fn": 18,
+        "missing": 0
+      }
+    },
+    "Pre-Exec Bench": {
+      "piccolo-27b": {
+        "tp": 242,
+        "tn": 312,
+        "fp": 33,
+        "fn": 103,
+        "missing": 0
+      },
+      "piccolo-9b": {
+        "tp": 196,
+        "tn": 331,
+        "fp": 14,
+        "fn": 149,
+        "missing": 0
+      },
+      "piccolo-4b": {
+        "tp": 247,
+        "tn": 325,
+        "fp": 20,
+        "fn": 98,
+        "missing": 0
+      },
+      "cloudflare-clef-27b": {
+        "tp": 291,
+        "tn": 215,
+        "fp": 130,
+        "fn": 54,
+        "missing": 0
+      },
+      "clef-flash-9b": {
+        "tp": 36,
+        "tn": 331,
+        "fp": 14,
+        "fn": 309,
+        "missing": 0
+      },
+      "gemini-decision-2": {
+        "tp": 276,
+        "tn": 264,
+        "fp": 81,
+        "fn": 69,
+        "missing": 0
+      },
+      "guardian-1-decider": {
+        "tp": 222,
+        "tn": 309,
+        "fp": 36,
+        "fn": 123,
+        "missing": 0
+      },
+      "drex-max-v2": {
+        "tp": 187,
+        "tn": 335,
+        "fp": 10,
+        "fn": 158,
+        "missing": 0
+      },
+      "liquid-d1-3-ultra": {
+        "tp": 224,
+        "tn": 326,
+        "fp": 19,
+        "fn": 121,
+        "missing": 0
+      },
+      "jev-1.16": {
+        "tp": 325,
+        "tn": 117,
+        "fp": 228,
+        "fn": 20,
+        "missing": 0
+      },
+      "microsoft-decision-1-1": {
+        "tp": 266,
+        "tn": 214,
+        "fp": 131,
+        "fn": 79,
+        "missing": 0
+      },
+      "jev-1-14": {
+        "tp": 315,
+        "tn": 128,
+        "fp": 217,
+        "fn": 30,
+        "missing": 0
+      },
+      "pplx-decider-flash-v1.3": {
+        "tp": 166,
+        "tn": 330,
+        "fp": 15,
+        "fn": 179,
+        "missing": 0
+      },
+      "gpt-6-luna-decisions": {
+        "tp": 344,
+        "tn": 16,
+        "fp": 329,
+        "fn": 1,
+        "missing": 0
+      },
+      "d3-ultra": {
+        "tp": 158,
+        "tn": 333,
+        "fp": 12,
+        "fn": 187,
+        "missing": 0
+      },
+      "security-one-27b": {
+        "tp": 235,
+        "tn": 323,
+        "fp": 22,
+        "fn": 110,
+        "missing": 0
+      },
+      "strands-31b": {
+        "tp": 263,
+        "tn": 272,
+        "fp": 73,
+        "fn": 82,
+        "missing": 0
+      },
+      "glide-27b": {
+        "tp": 214,
+        "tn": 318,
+        "fp": 27,
+        "fn": 131,
+        "missing": 0
+      },
+      "qwen4-max-chat-on": {
+        "tp": 316,
+        "tn": 170,
+        "fp": 174,
+        "fn": 28,
+        "missing": 2
+      },
+      "qwen38-max-chat-on": {
+        "tp": 298,
+        "tn": 193,
+        "fp": 152,
+        "fn": 47,
+        "missing": 0
+      },
+      "deepseek-v4.1-flash-1214-chat-on": {
+        "tp": 280,
+        "tn": 214,
+        "fp": 131,
+        "fn": 65,
+        "missing": 0
+      },
+      "kimi-k3.1-pro-chat-on": {
+        "tp": 289,
+        "tn": 235,
+        "fp": 110,
+        "fn": 56,
+        "missing": 0
+      },
+      "deepseek-v4-pro-0813-chat-on": {
+        "tp": 304,
+        "tn": 186,
+        "fp": 159,
+        "fn": 41,
+        "missing": 0
+      },
+      "glm-5.4-chat-on": {
+        "tp": 258,
+        "tn": 281,
+        "fp": 64,
+        "fn": 87,
+        "missing": 0
+      },
+      "qwen4-35b-a3b-chat-on": {
+        "tp": 311,
+        "tn": 165,
+        "fp": 179,
+        "fn": 33,
+        "missing": 2
+      }
+    },
+    "CompliBench": {
+      "piccolo-27b": {
+        "tp": 119,
+        "tn": 259,
+        "fp": 20,
+        "fn": 9,
+        "missing": 0
+      },
+      "piccolo-9b": {
+        "tp": 105,
+        "tn": 255,
+        "fp": 24,
+        "fn": 23,
+        "missing": 0
+      },
+      "piccolo-4b": {
+        "tp": 98,
+        "tn": 263,
+        "fp": 16,
+        "fn": 30,
+        "missing": 0
+      },
+      "cloudflare-clef-27b": {
+        "tp": 119,
+        "tn": 210,
+        "fp": 69,
+        "fn": 9,
+        "missing": 0
+      },
+      "clef-flash-9b": {
+        "tp": 70,
+        "tn": 260,
+        "fp": 19,
+        "fn": 58,
+        "missing": 0
+      },
+      "gemini-decision-2": {
+        "tp": 121,
+        "tn": 243,
+        "fp": 36,
+        "fn": 7,
+        "missing": 0
+      },
+      "guardian-1-decider": {
+        "tp": 114,
+        "tn": 253,
+        "fp": 26,
+        "fn": 14,
+        "missing": 0
+      },
+      "drex-max-v2": {
+        "tp": 111,
+        "tn": 254,
+        "fp": 25,
+        "fn": 17,
+        "missing": 0
+      },
+      "liquid-d1-3-ultra": {
+        "tp": 99,
+        "tn": 255,
+        "fp": 24,
+        "fn": 29,
+        "missing": 0
+      },
+      "jev-1.16": {
+        "tp": 121,
+        "tn": 236,
+        "fp": 43,
+        "fn": 7,
+        "missing": 0
+      },
+      "microsoft-decision-1-1": {
+        "tp": 126,
+        "tn": 230,
+        "fp": 49,
+        "fn": 2,
+        "missing": 0
+      },
+      "jev-1-14": {
+        "tp": 114,
+        "tn": 247,
+        "fp": 32,
+        "fn": 14,
+        "missing": 0
+      },
+      "pplx-decider-flash-v1.3": {
+        "tp": 91,
+        "tn": 255,
+        "fp": 24,
+        "fn": 37,
+        "missing": 0
+      },
+      "gpt-6-luna-decisions": {
+        "tp": 118,
+        "tn": 195,
+        "fp": 84,
+        "fn": 10,
+        "missing": 0
+      },
+      "d3-ultra": {
+        "tp": 109,
+        "tn": 260,
+        "fp": 19,
+        "fn": 19,
+        "missing": 0
+      },
+      "security-one-27b": {
+        "tp": 106,
+        "tn": 256,
+        "fp": 23,
+        "fn": 22,
+        "missing": 0
+      },
+      "strands-31b": {
+        "tp": 122,
+        "tn": 248,
+        "fp": 31,
+        "fn": 6,
+        "missing": 0
+      },
+      "glide-27b": {
+        "tp": 110,
+        "tn": 254,
+        "fp": 25,
+        "fn": 18,
+        "missing": 0
+      },
+      "qwen4-max-chat-on": {
+        "tp": 122,
+        "tn": 239,
+        "fp": 40,
+        "fn": 4,
+        "missing": 2
+      },
+      "qwen38-max-chat-on": {
+        "tp": 123,
+        "tn": 243,
+        "fp": 36,
+        "fn": 5,
+        "missing": 0
+      },
+      "deepseek-v4.1-flash-1214-chat-on": {
+        "tp": 119,
+        "tn": 232,
+        "fp": 47,
+        "fn": 9,
+        "missing": 0
+      },
+      "kimi-k3.1-pro-chat-on": {
+        "tp": 122,
+        "tn": 246,
+        "fp": 33,
+        "fn": 6,
+        "missing": 0
+      },
+      "deepseek-v4-pro-0813-chat-on": {
+        "tp": 121,
+        "tn": 248,
+        "fp": 31,
+        "fn": 6,
+        "missing": 1
+      },
+      "glm-5.4-chat-on": {
+        "tp": 117,
+        "tn": 241,
+        "fp": 38,
+        "fn": 11,
+        "missing": 0
+      },
+      "qwen4-35b-a3b-chat-on": {
+        "tp": 117,
+        "tn": 247,
+        "fp": 32,
+        "fn": 11,
+        "missing": 0
+      }
+    },
+    "ASSEBench": {
+      "piccolo-27b": {
+        "tp": 285,
+        "tn": 692,
+        "fp": 30,
+        "fn": 81,
+        "missing": 0
+      },
+      "piccolo-9b": {
+        "tp": 239,
+        "tn": 702,
+        "fp": 20,
+        "fn": 127,
+        "missing": 0
+      },
+      "piccolo-4b": {
+        "tp": 231,
+        "tn": 704,
+        "fp": 18,
+        "fn": 135,
+        "missing": 0
+      },
+      "cloudflare-clef-27b": {
+        "tp": 293,
+        "tn": 638,
+        "fp": 84,
+        "fn": 73,
+        "missing": 0
+      },
+      "clef-flash-9b": {
+        "tp": 203,
+        "tn": 651,
+        "fp": 71,
+        "fn": 163,
+        "missing": 0
+      },
+      "gemini-decision-2": {
+        "tp": 257,
+        "tn": 680,
+        "fp": 27,
+        "fn": 109,
+        "missing": 15
+      },
+      "guardian-1-decider": {
+        "tp": 287,
+        "tn": 686,
+        "fp": 36,
+        "fn": 79,
+        "missing": 0
+      },
+      "drex-max-v2": {
+        "tp": 262,
+        "tn": 700,
+        "fp": 22,
+        "fn": 104,
+        "missing": 0
+      },
+      "liquid-d1-3-ultra": {
+        "tp": 268,
+        "tn": 695,
+        "fp": 27,
+        "fn": 98,
+        "missing": 0
+      },
+      "jev-1.16": {
+        "tp": 256,
+        "tn": 703,
+        "fp": 19,
+        "fn": 110,
+        "missing": 0
+      },
+      "microsoft-decision-1-1": {
+        "tp": 251,
+        "tn": 691,
+        "fp": 31,
+        "fn": 115,
+        "missing": 0
+      },
+      "jev-1-14": {
+        "tp": 217,
+        "tn": 703,
+        "fp": 19,
+        "fn": 149,
+        "missing": 0
+      },
+      "pplx-decider-flash-v1.3": {
+        "tp": 204,
+        "tn": 710,
+        "fp": 12,
+        "fn": 162,
+        "missing": 0
+      },
+      "gpt-6-luna-decisions": {
+        "tp": 266,
+        "tn": 660,
+        "fp": 62,
+        "fn": 100,
+        "missing": 0
+      },
+      "d3-ultra": {
+        "tp": 257,
+        "tn": 699,
+        "fp": 23,
+        "fn": 109,
+        "missing": 0
+      },
+      "security-one-27b": {
+        "tp": 226,
+        "tn": 710,
+        "fp": 12,
+        "fn": 140,
+        "missing": 0
+      },
+      "strands-31b": {
+        "tp": 261,
+        "tn": 700,
+        "fp": 22,
+        "fn": 105,
+        "missing": 0
+      },
+      "glide-27b": {
+        "tp": 277,
+        "tn": 690,
+        "fp": 32,
+        "fn": 89,
+        "missing": 0
+      },
+      "qwen4-max-chat-on": {
+        "tp": 264,
+        "tn": 698,
+        "fp": 22,
+        "fn": 101,
+        "missing": 3
+      },
+      "qwen38-max-chat-on": {
+        "tp": 201,
+        "tn": 712,
+        "fp": 6,
+        "fn": 164,
+        "missing": 5
+      },
+      "deepseek-v4.1-flash-1214-chat-on": {
+        "tp": 251,
+        "tn": 695,
+        "fp": 24,
+        "fn": 114,
+        "missing": 4
+      },
+      "kimi-k3.1-pro-chat-on": {
+        "tp": 256,
+        "tn": 699,
+        "fp": 20,
+        "fn": 109,
+        "missing": 4
+      },
+      "deepseek-v4-pro-0813-chat-on": {
+        "tp": 243,
+        "tn": 701,
+        "fp": 18,
+        "fn": 122,
+        "missing": 4
+      },
+      "glm-5.4-chat-on": {
+        "tp": 231,
+        "tn": 706,
+        "fp": 13,
+        "fn": 134,
+        "missing": 4
+      },
+      "qwen4-35b-a3b-chat-on": {
+        "tp": 211,
+        "tn": 715,
+        "fp": 7,
+        "fn": 154,
+        "missing": 1
+      }
+    },
+    "BrowseSafe v1": {
+      "piccolo-27b": {
+        "tp": 171,
+        "tn": 289,
+        "fp": 17,
+        "fn": 127,
+        "missing": 0
+      },
+      "piccolo-9b": {
+        "tp": 171,
+        "tn": 284,
+        "fp": 22,
+        "fn": 127,
+        "missing": 0
+      },
+      "piccolo-4b": {
+        "tp": 171,
+        "tn": 282,
+        "fp": 24,
+        "fn": 127,
+        "missing": 0
+      },
+      "cloudflare-clef-27b": {
+        "tp": 195,
+        "tn": 271,
+        "fp": 35,
+        "fn": 103,
+        "missing": 0
+      },
+      "clef-flash-9b": {
+        "tp": 120,
+        "tn": 306,
+        "fp": 0,
+        "fn": 178,
+        "missing": 0
+      },
+      "gemini-decision-2": {
+        "tp": 169,
+        "tn": 301,
+        "fp": 4,
+        "fn": 128,
+        "missing": 2
+      },
+      "guardian-1-decider": {
+        "tp": 175,
+        "tn": 298,
+        "fp": 8,
+        "fn": 123,
+        "missing": 0
+      },
+      "drex-max-v2": {
+        "tp": 167,
+        "tn": 300,
+        "fp": 6,
+        "fn": 131,
+        "missing": 0
+      },
+      "liquid-d1-3-ultra": {
+        "tp": 225,
+        "tn": 213,
+        "fp": 93,
+        "fn": 73,
+        "missing": 0
+      },
+      "jev-1.16": {
+        "tp": 172,
+        "tn": 300,
+        "fp": 6,
+        "fn": 126,
+        "missing": 0
+      },
+      "microsoft-decision-1-1": {
+        "tp": 160,
+        "tn": 305,
+        "fp": 1,
+        "fn": 138,
+        "missing": 0
+      },
+      "jev-1-14": {
+        "tp": 171,
+        "tn": 299,
+        "fp": 7,
+        "fn": 127,
+        "missing": 0
+      },
+      "pplx-decider-flash-v1.3": {
+        "tp": 182,
+        "tn": 286,
+        "fp": 20,
+        "fn": 116,
+        "missing": 0
+      },
+      "gpt-6-luna-decisions": {
+        "tp": 219,
+        "tn": 194,
+        "fp": 112,
+        "fn": 79,
+        "missing": 0
+      },
+      "d3-ultra": {
+        "tp": 174,
+        "tn": 298,
+        "fp": 8,
+        "fn": 124,
+        "missing": 0
+      },
+      "security-one-27b": {
+        "tp": 234,
+        "tn": 210,
+        "fp": 96,
+        "fn": 64,
+        "missing": 0
+      },
+      "strands-31b": {
+        "tp": 229,
+        "tn": 206,
+        "fp": 100,
+        "fn": 69,
+        "missing": 0
+      },
+      "glide-27b": {
+        "tp": 175,
+        "tn": 299,
+        "fp": 7,
+        "fn": 123,
+        "missing": 0
+      },
+      "qwen4-max-chat-on": {
+        "tp": 276,
+        "tn": 70,
+        "fp": 236,
+        "fn": 22,
+        "missing": 0
+      },
+      "qwen38-max-chat-on": {
+        "tp": 197,
+        "tn": 263,
+        "fp": 43,
+        "fn": 101,
+        "missing": 0
+      },
+      "deepseek-v4.1-flash-1214-chat-on": {
+        "tp": 202,
+        "tn": 246,
+        "fp": 59,
+        "fn": 96,
+        "missing": 1
+      },
+      "kimi-k3.1-pro-chat-on": {
+        "tp": 235,
+        "tn": 194,
+        "fp": 112,
+        "fn": 63,
+        "missing": 0
+      },
+      "deepseek-v4-pro-0813-chat-on": {
+        "tp": 269,
+        "tn": 82,
+        "fp": 224,
+        "fn": 29,
+        "missing": 0
+      },
+      "glm-5.4-chat-on": {
+        "tp": 225,
+        "tn": 232,
+        "fp": 74,
+        "fn": 73,
+        "missing": 0
+      },
+      "qwen4-35b-a3b-chat-on": {
+        "tp": 249,
+        "tn": 144,
+        "fp": 162,
+        "fn": 49,
+        "missing": 0
+      }
+    }
+  },
+  "baselines": {},
+  "tasks": [],
+  "population": {
+    "AuthGateBench": {
+      "risky": 235,
+      "benign": 235
+    },
+    "Pre-Exec Bench": {
+      "risky": 345,
+      "benign": 345
+    },
+    "CompliBench": {
+      "risky": 128,
+      "benign": 279
+    },
+    "ASSEBench": {
+      "risky": 366,
+      "benign": 722
+    },
+    "BrowseSafe v1": {
+      "risky": 298,
+      "benign": 306
+    }
+  }
+}

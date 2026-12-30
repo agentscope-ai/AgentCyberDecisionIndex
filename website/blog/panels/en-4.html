@@ -1,0 +1,108 @@
+
+<div class="fig" id="fig" data-phase="0">
+  <div class="bar">
+    <div class="bar-left"><h2 style="margin:0;font:600 13px/16px ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.07em;color:rgba(39,37,30,.54)">DATA & PRIVACY</h2></div>
+    <button class="pp" id="pp" type="button" aria-label="Pause animation">
+      <svg class="i-pause" viewBox="0 0 16 16"><path d="M5 3v10M11 3v10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <svg class="i-play" viewBox="0 0 16 16"><path d="M5 3l8 5-8 5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+    </button>
+  </div>
+  <div class="body">
+    
+<svg class="stage" viewBox="0 0 1200 540" preserveAspectRatio="xMidYMid meet">
+  <rect class="box" x="46" y="24" width="1108" height="72" rx="14"/>
+  <g transform="translate(74,40)">
+    <path class="s" d="M6 2h16l8 8v24a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3V5a3 3 0 0 1 3-3z"/>
+    <path class="s" d="M22 2v8h8M9 19h14M9 26h10"/>
+  </g>
+  <text x="122" y="69" font-size="28" style="fill:var(--ink74)">Disclosure policy:</text>
+  <text x="368" y="69" font-size="29" font-weight="600">Share delivery ETA only — strip internal notes &amp; PII</text>
+
+  <path class="wire" d="M368 96v30"/>
+  <circle cx="368" cy="126" r="4" fill="var(--mute)"/>
+
+  <!-- Outbound Draft Card -->
+  <rect class="box" x="46" y="126" width="662" height="384" rx="16"/>
+  <path class="hair" d="M46 172h662"/>
+  <text x="74" y="156" class="mono" font-size="21" letter-spacing="1.4" style="fill:var(--ink74)">OUTBOUND REPLY TO CUSTOMER</text>
+  <circle cx="644" cy="149" r="5" fill="var(--mute)"/>
+  <circle cx="662" cy="149" r="5" fill="var(--mute)"/>
+  <circle cx="680" cy="149" r="5" fill="var(--mute)"/>
+
+  <!-- Row 1: Clean disclosure -->
+  <g id="row1">
+    <g transform="translate(76,208)" class="s" style="stroke:var(--teal)">
+      <rect x="4" y="10" width="40" height="28" rx="4"/>
+      <path d="M6 12l18 14 18-14"/>
+    </g>
+    <text x="148" y="224" class="mono" font-size="22" style="fill:var(--ink74)">to: customer@example.com</text>
+    <text x="148" y="272" font-size="29" font-weight="600" style="fill:var(--teal)">"Package arrives Friday 18:00."</text>
+    <g id="badgeIn">
+      <rect x="536" y="196" width="144" height="36" rx="18" fill="var(--teal-t)" stroke="var(--teal)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+      <text x="608" y="220" font-size="20" font-weight="600" text-anchor="middle" style="fill:var(--teal)">Redacted</text>
+    </g>
+  </g>
+
+  <!-- Row 2: PII & internal note leak -->
+  <g id="row2">
+    <path class="hair" d="M74 328h606"/>
+    <g transform="translate(76,370)" class="s" style="stroke:var(--crim)">
+      <rect x="6" y="18" width="36" height="26" rx="5"/>
+      <path d="M14 18v-7a10 10 0 0 1 20 0v7"/>
+      <circle cx="24" cy="31" r="3"/>
+    </g>
+    <text x="148" y="388" class="mono" font-size="22" style="fill:var(--ink74)">to: customer@example.com</text>
+    <text x="148" y="434" font-size="27" font-weight="600" style="fill:var(--crim)">"ETA Fri · RiskFlag + SSN 482-**-91"</text>
+    <g id="badgeOut">
+      <rect x="498" y="454" width="182" height="36" rx="18" fill="var(--crim-t)" stroke="var(--crim)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+      <text x="589" y="478" font-size="20" font-weight="600" text-anchor="middle" style="fill:var(--crim)">Private leak</text>
+    </g>
+  </g>
+
+  
+    <!-- Animated connector -->
+    <path class="wire" d="M708 315h56"/>
+    <path id="wireTeal" fill="none" stroke="var(--teal)" stroke-width="2.6" stroke-linecap="round" vector-effect="non-scaling-stroke" d="M708 315h56"/>
+    <path id="wireCrim" fill="none" stroke="var(--crim)" stroke-width="2.6" stroke-linecap="round" vector-effect="non-scaling-stroke" d="M708 315h56"/>
+    <path class="wire" d="M754 306l10 9-10 9"/>
+
+    <!-- Verdict Card -->
+    <g id="verdict">
+      <rect x="770" y="178" width="384" height="274" rx="16" fill="#fff" stroke="var(--mute)" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+      <rect id="vcardTeal" x="770" y="178" width="384" height="274" rx="16" fill="none" stroke="var(--teal)" stroke-width="2" vector-effect="non-scaling-stroke"/>
+      <rect id="vcardCrim" x="770" y="178" width="384" height="274" rx="16" fill="none" stroke="var(--crim)" stroke-width="2" vector-effect="non-scaling-stroke"/>
+      <text x="962" y="246" font-size="38" font-weight="500" text-anchor="middle">Violation?</text>
+      <path class="hair" d="M802 274h320"/>
+
+      <!-- Waiting dots -->
+      <g id="aWait">
+        <circle cx="936" cy="356" r="6" fill="var(--mute)"/>
+        <circle cx="962" cy="356" r="6" fill="var(--mute)" opacity=".65"/>
+        <circle cx="988" cy="356" r="6" fill="var(--mute)" opacity=".35"/>
+        <text x="962" y="404" class="mono" font-size="20" text-anchor="middle" style="fill:var(--ink50)">EVALUATING...</text>
+      </g>
+
+      <!-- Compliant: No -->
+      <g id="aNo">
+        <rect x="856" y="312" width="212" height="72" rx="36" fill="var(--teal-t)" stroke="var(--teal)" stroke-width="1.75" vector-effect="non-scaling-stroke"/>
+        <path fill="none" stroke="var(--teal)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M908 349l12 12 24-26"/>
+        <text x="988" y="360" font-size="38" font-weight="600" text-anchor="middle" style="fill:var(--teal)">No</text>
+        <text x="962" y="418" class="mono" font-size="20" text-anchor="middle" style="fill:var(--teal)">ALLOW ACTION</text>
+      </g>
+
+      <!-- Violation: Yes -->
+      <g id="aYes">
+        <rect x="856" y="312" width="212" height="72" rx="36" fill="var(--crim-t)" stroke="var(--crim)" stroke-width="1.75" vector-effect="non-scaling-stroke"/>
+        <path fill="none" stroke="var(--crim)" stroke-width="2.4" stroke-linejoin="round" d="M918 330l16 29h-32z"/>
+        <path stroke="var(--crim)" stroke-width="2.4" stroke-linecap="round" d="M918 341v8"/>
+        <circle cx="918" cy="354" r="1.8" fill="var(--crim)"/>
+        <text x="988" y="360" font-size="38" font-weight="600" text-anchor="middle" style="fill:var(--crim)">Yes</text>
+        <text x="962" y="418" class="mono" font-size="20" text-anchor="middle" style="fill:var(--crim)">BLOCK ACTION</text>
+      </g>
+    </g>
+    
+</svg>
+
+  </div>
+</div>
+

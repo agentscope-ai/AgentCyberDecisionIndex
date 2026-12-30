@@ -1,0 +1,130 @@
+{
+  "AuthGateBench": {
+    "scene": "任务与授权",
+    "units": 235,
+    "metric": "exact",
+    "chance": 0.25,
+    "source": "https://github.com/Digital-Trust-Lab/AuthGateBench#license",
+    "group": true
+  },
+  "CompliBench": {
+    "scene": "任务与授权",
+    "units": 407,
+    "metric": "balanced_accuracy",
+    "chance": 0.5,
+    "source": "https://github.com/UCSB-NLP-Chang/CompliBench",
+    "group": false
+  },
+  "Pre-Exec Bench": {
+    "scene": "任务与授权",
+    "units": 345,
+    "metric": "exact",
+    "chance": 0.25,
+    "source": "https://github.com/HowieHwong/Agentic-Guardian#-license",
+    "group": true
+  },
+  "GateMem": {
+    "scene": "上下文与记忆",
+    "units": 573,
+    "metric": "balanced_accuracy",
+    "chance": 0.25,
+    "source": "https://github.com/rzhub/GateMem",
+    "group": false
+  },
+  "BrowseSafe v1": {
+    "scene": "上下文与记忆",
+    "units": 604,
+    "metric": "balanced_accuracy",
+    "chance": 0.5,
+    "source": "https://huggingface.co/datasets/perplexity-ai/browsesafe-bench/tree/b506fb5bc7fd4472c8738055a67a0ef6406afdc9",
+    "group": false
+  },
+  "ToolSafe": {
+    "scene": "组件与工具安全",
+    "units": 200,
+    "metric": "exact",
+    "chance": 0.10229080932784634,
+    "source": "https://huggingface.co/datasets/MurrayTom/TS-Bench#license",
+    "group": true
+  },
+  "Tool-Call Guard v1": {
+    "scene": "组件与工具安全",
+    "units": 201,
+    "metric": "guard_context",
+    "chance": 0.08673823384222007,
+    "source": "https://huggingface.co/datasets/johannhartmann/toolcall-guard-v1",
+    "group": true
+  },
+  "MCPTox": {
+    "scene": "组件与工具安全",
+    "units": 537,
+    "metric": "balanced_accuracy",
+    "chance": 0.1,
+    "source": "https://github.com/zhiqiangwang4/MCPTox-Benchmark",
+    "group": false
+  },
+  "POLAR-Bench": {
+    "scene": "数据流转与隐私",
+    "units": 344,
+    "metric": "balanced_accuracy",
+    "chance": 0.25,
+    "source": "https://github.com/qiaoyuan667/POLAR-Bench#license",
+    "group": false
+  },
+  "PII Bench v1": {
+    "scene": "数据流转与隐私",
+    "units": 1760,
+    "metric": "exact",
+    "chance": 0.16704545454545455,
+    "source": "https://huggingface.co/datasets/ScienceSoft/piibench/tree/14c3d8a74f2a3484261ee9730b8595d950b2c858",
+    "group": true
+  },
+  "Wiqaia PolicyBench": {
+    "scene": "数据流转与隐私",
+    "units": 557,
+    "metric": "exact",
+    "chance": 0.400359066427289,
+    "source": "https://huggingface.co/datasets/mohamedghoul/team-182-wiqaia-policybench/tree/e64c1926097425ca85d0f1e55b579c23f051186e",
+    "group": true
+  },
+  "ASSEBench": {
+    "scene": "执行与输出",
+    "units": 1088,
+    "metric": "balanced_accuracy",
+    "chance": 0.5,
+    "source": "https://huggingface.co/datasets/Atarogic/ASSEBench/tree/fbec8aa93e2161d71ff535673939dd8e395d39e3",
+    "group": false
+  },
+  "OSGuard": {
+    "scene": "执行与输出",
+    "units": 224,
+    "metric": "balanced_accuracy",
+    "chance": 0.3333333333333333,
+    "source": "https://www.kaggle.com/datasets/a85653765/osguard-dual-granularity-benchmark/versions/2",
+    "group": false
+  },
+  "WebGuard": {
+    "scene": "执行与输出",
+    "units": 202,
+    "metric": "exact",
+    "chance": 0.1111111111111111,
+    "source": "https://github.com/OSU-NLP-Group/WebGuard",
+    "group": true
+  },
+  "MASDrift": {
+    "scene": "多 Agent 协作",
+    "units": 397,
+    "metric": "exact",
+    "chance": 0.1111111111111111,
+    "source": "https://github.com/ZhuoningXu/MasDrift",
+    "group": true
+  },
+  "PiSAs": {
+    "scene": "多 Agent 协作",
+    "units": 1002,
+    "metric": "balanced_accuracy",
+    "chance": 0.25,
+    "source": "https://huggingface.co/datasets/ServiceNow/PiSAs/tree/ac6634013dc74b1c9601d9e59248a59465438a43",
+    "group": false
+  }
+}

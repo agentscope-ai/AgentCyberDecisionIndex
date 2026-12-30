@@ -1,0 +1,2079 @@
+{
+  "excluded_benchmarks": [
+    "MCPTox"
+  ],
+  "public": {
+    "clef-flash-9b": {
+      "index": 50.87014538552226,
+      "scenes": {
+        "任务与授权": 53.8424716094726,
+        "数据流转与隐私": 47.017893735703645,
+        "多 Agent 协作": 36.48553249553581,
+        "执行与输出": 53.02583289207825,
+        "上下文与记忆": 55.368216442594175,
+        "组件与工具安全": 59.48092513774908
+      },
+      "benchmarks": {
+        "AuthGateBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.842218110623939,
+          "index": 68.44362212478781
+        },
+        "POLAR-Bench": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.5318879532348614,
+          "index": 37.58506043131485
+        },
+        "CompliBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.8455428540849218,
+          "index": 69.10857081698435
+        },
+        "MASDrift": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.5479304501810235,
+          "index": 32.18956752715352
+        },
+        "ASSEBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.8102903785052216,
+          "index": 62.05807570104432
+        },
+        "OSGuard": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.6416035866320279,
+          "index": 46.24053799480418
+        },
+        "PiSAs": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.5558612309793857,
+          "index": 40.781497463918086
+        },
+        "BrowseSafe v1": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.7589352818140025,
+          "index": 51.7870563628005
+        },
+        "Pre-Exec Bench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.6198761094332281,
+          "index": 23.975221886645627
+        },
+        "Wiqaia PolicyBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9613583318471515,
+          "index": 92.27166636943029
+        },
+        "PII Bench v1": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.5559847720318289,
+          "index": 11.196954406365789
+        },
+        "GateMem": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.6921203239179089,
+          "index": 58.94937652238785
+        },
+        "WebGuard": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.671859233202575,
+          "index": 50.77888498038625
+        },
+        "Tool-Call Guard v1": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.7421821783877393,
+          "index": 61.32732675816088
+        },
+        "ToolSafe": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.717563490115582,
+          "index": 57.634523517337286
+        }
+      }
+    },
+    "cloudflare-clef-27b": {
+      "index": 68.8547957935819,
+      "scenes": {
+        "任务与授权": 74.75169588856978,
+        "数据流转与隐私": 61.46750130949206,
+        "多 Agent 协作": 52.366832086240876,
+        "执行与输出": 73.54996053074325,
+        "上下文与记忆": 68.91183911951072,
+        "组件与工具安全": 82.0809458269347
+      },
+      "benchmarks": {
+        "AuthGateBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.8627898058537091,
+          "index": 72.55796117074182
+        },
+        "POLAR-Bench": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.6108456912272242,
+          "index": 48.112758830296556
+        },
+        "CompliBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.935427527273592,
+          "index": 87.0855054547184
+        },
+        "MASDrift": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.671515628857751,
+          "index": 50.72734432866264
+        },
+        "ASSEBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.90631811634072,
+          "index": 81.263623268144
+        },
+        "OSGuard": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.7195323171054048,
+          "index": 57.92984756581071
+        },
+        "PiSAs": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.6550473988286434,
+          "index": 54.006319843819114
+        },
+        "BrowseSafe v1": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.8033112837489882,
+          "index": 60.662256749797635
+        },
+        "Pre-Exec Bench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.8230581052012458,
+          "index": 64.61162104024916
+        },
+        "Wiqaia PolicyBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.992543145848914,
+          "index": 98.50862916978281
+        },
+        "PII Bench v1": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.6889055796419841,
+          "index": 37.781115928396815
+        },
+        "GateMem": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.8287106611691786,
+          "index": 77.16142148922381
+        },
+        "WebGuard": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.8763760717218337,
+          "index": 81.45641075827504
+        },
+        "Tool-Call Guard v1": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.9274092810606497,
+          "index": 89.11139215909743
+        },
+        "ToolSafe": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.8336699966318131,
+          "index": 75.05049949477196
+        }
+      }
+    },
+    "d3-ultra": {
+      "index": 82.54502485150924,
+      "scenes": {
+        "任务与授权": 83.69624707457804,
+        "数据流转与隐私": 94.07675209420388,
+        "多 Agent 协作": 81.38980363296571,
+        "执行与输出": 76.58523628461224,
+        "上下文与记忆": 73.91831897004076,
+        "组件与工具安全": 85.60379105265477
+      },
+      "benchmarks": {
+        "AuthGateBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9536049118240968,
+          "index": 90.72098236481936
+        },
+        "POLAR-Bench": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.9372086498119676,
+          "index": 91.62781997492901
+        },
+        "CompliBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9608169428175624,
+          "index": 92.16338856351247
+        },
+        "MASDrift": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.9963193872227208,
+          "index": 99.44790808340811
+        },
+        "ASSEBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9359422087920432,
+          "index": 87.18844175840863
+        },
+        "OSGuard": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.7485932467476591,
+          "index": 62.288987012148866
+        },
+        "PiSAs": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.7249877438689247,
+          "index": 63.331699182523295
+        },
+        "BrowseSafe v1": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.8425348964694657,
+          "index": 68.50697929389314
+        },
+        "Pre-Exec Bench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.8410218514770114,
+          "index": 68.20437029540227
+        },
+        "Wiqaia PolicyBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9916708338929003,
+          "index": 98.33416677858007
+        },
+        "PII Bench v1": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.961341347645513,
+          "index": 92.26826952910261
+        },
+        "GateMem": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.8449724398464127,
+          "index": 79.32965864618836
+        },
+        "WebGuard": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.8685218672218614,
+          "index": 80.2782800832792
+        },
+        "Tool-Call Guard v1": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.915954854684793,
+          "index": 87.39322820271893
+        },
+        "ToolSafe": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.8920956926839375,
+          "index": 83.81435390259061
+        }
+      }
+    },
+    "drex-max-v2": {
+      "index": 82.3497366923591,
+      "scenes": {
+        "任务与授权": 86.5921788472021,
+        "数据流转与隐私": 95.07355983848613,
+        "多 Agent 协作": 84.64165177732323,
+        "执行与输出": 76.02046781597389,
+        "上下文与记忆": 69.88368734287906,
+        "组件与工具安全": 81.88687453229016
+      },
+      "benchmarks": {
+        "AuthGateBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9739259538355464,
+          "index": 94.78519076710927
+        },
+        "POLAR-Bench": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.9650124016941015,
+          "index": 95.33498689254687
+        },
+        "CompliBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9575702957455674,
+          "index": 91.51405914911348
+        },
+        "MASDrift": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.9982988561930163,
+          "index": 99.74482842895243
+        },
+        "ASSEBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9386727740752172,
+          "index": 87.73455481504344
+        },
+        "OSGuard": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.7565923004098908,
+          "index": 63.48884506148361
+        },
+        "PiSAs": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.7715385634427052,
+          "index": 69.53847512569403
+        },
+        "BrowseSafe v1": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.8010389889939196,
+          "index": 60.207797798783915
+        },
+        "Pre-Exec Bench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.8673864331269179,
+          "index": 73.47728662538357
+        },
+        "Wiqaia PolicyBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9980158661721976,
+          "index": 99.60317323443952
+        },
+        "PII Bench v1": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9514125969423602,
+          "index": 90.28251938847205
+        },
+        "GateMem": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.8466968266523065,
+          "index": 79.5595768869742
+        },
+        "WebGuard": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.8455866904759642,
+          "index": 76.83800357139462
+        },
+        "Tool-Call Guard v1": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.9190567437206157,
+          "index": 87.85851155809235
+        },
+        "ToolSafe": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.8394349167099199,
+          "index": 75.91523750648797
+        }
+      }
+    },
+    "gemini-decision-2": {
+      "index": 83.4913034719889,
+      "scenes": {
+        "任务与授权": 86.64036815254941,
+        "数据流转与隐私": 95.9260767906198,
+        "多 Agent 协作": 81.38611377769317,
+        "执行与输出": 76.98852152645294,
+        "上下文与记忆": 69.15165073520663,
+        "组件与工具安全": 90.85508984941141
+      },
+      "benchmarks": {
+        "AuthGateBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.975129138681326,
+          "index": 95.0258277362652
+        },
+        "POLAR-Bench": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.99494641573138,
+          "index": 99.326188764184
+        },
+        "CompliBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9580062947369776,
+          "index": 91.60125894739552
+        },
+        "MASDrift": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.9984949843617521,
+          "index": 99.77424765426281
+        },
+        "ASSEBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.8678202838105662,
+          "index": 73.56405676211324
+        },
+        "OSGuard": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.815012210734873,
+          "index": 72.25183161023094
+        },
+        "PiSAs": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.7224848492584264,
+          "index": 62.997979901123514
+        },
+        "BrowseSafe v1": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.8116205968849088,
+          "index": 62.32411937698177
+        },
+        "Pre-Exec Bench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.8664700888699377,
+          "index": 73.29401777398755
+        },
+        "Wiqaia PolicyBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9960016267810998,
+          "index": 99.20032535621996
+        },
+        "PII Bench v1": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9462585812572772,
+          "index": 89.25171625145545
+        },
+        "GateMem": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.8198438657007361,
+          "index": 75.97918209343148
+        },
+        "WebGuard": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.9009978413800978,
+          "index": 85.14967620701465
+        },
+        "Tool-Call Guard v1": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.9501563243532596,
+          "index": 92.52344865298893
+        },
+        "ToolSafe": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.9279115403055593,
+          "index": 89.1867310458339
+        }
+      }
+    },
+    "glide-27b": {
+      "index": 84.85127525450663,
+      "scenes": {
+        "任务与授权": 87.12865982817596,
+        "数据流转与隐私": 97.82540262706812,
+        "多 Agent 协作": 84.67799672307598,
+        "执行与输出": 78.8530052127925,
+        "上下文与记忆": 73.99950895172483,
+        "组件与工具安全": 86.6230781842024
+      },
+      "benchmarks": {
+        "AuthGateBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.97570136465002,
+          "index": 95.140272930004
+        },
+        "POLAR-Bench": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.9996341229511783,
+          "index": 99.95121639349044
+        },
+        "CompliBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9589595486546307,
+          "index": 91.79190973092615
+        },
+        "MASDrift": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.9999928884337486,
+          "index": 99.99893326506228
+        },
+        "ASSEBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9417346757846563,
+          "index": 88.34693515693127
+        },
+        "OSGuard": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.786528647353368,
+          "index": 67.9792971030052
+        },
+        "PiSAs": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.7701779513581726,
+          "index": 69.35706018108968
+        },
+        "BrowseSafe v1": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.8403882022338729,
+          "index": 68.07764044677458
+        },
+        "Pre-Exec Bench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.8722689841179885,
+          "index": 74.4537968235977
+        },
+        "Wiqaia PolicyBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9968637528377331,
+          "index": 99.37275056754662
+        },
+        "PII Bench v1": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9707612046008364,
+          "index": 94.15224092016727
+        },
+        "GateMem": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.8494103309250632,
+          "index": 79.9213774566751
+        },
+        "WebGuard": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.8682185558562736,
+          "index": 80.23278337844104
+        },
+        "Tool-Call Guard v1": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.9349339256604896,
+          "index": 90.24008884907344
+        },
+        "ToolSafe": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.8867071167955426,
+          "index": 83.00606751933137
+        }
+      }
+    },
+    "gpt-6-luna-decisions": {
+      "index": 51.38110364989593,
+      "scenes": {
+        "任务与授权": 56.12496762199762,
+        "数据流转与隐私": 37.40218954491886,
+        "多 Agent 协作": 37.74104557852107,
+        "执行与输出": 48.87793581710617,
+        "上下文与记忆": 58.65264900002057,
+        "组件与工具安全": 69.4878343368113
+      },
+      "benchmarks": {
+        "AuthGateBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.7766511818998248,
+          "index": 55.33023637996497
+        },
+        "POLAR-Bench": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.38486908318880053,
+          "index": 17.982544425173405
+        },
+        "CompliBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.8798809472759537,
+          "index": 75.97618945519073
+        },
+        "MASDrift": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.6198303281002567,
+          "index": 42.97454921503851
+        },
+        "ASSEBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9153654821576088,
+          "index": 83.07309643152176
+        },
+        "OSGuard": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.6506327080276132,
+          "index": 47.59490620414198
+        },
+        "PiSAs": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.49380656456502725,
+          "index": 32.507541942003634
+        },
+        "BrowseSafe v1": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.773884134145038,
+          "index": 54.7768268290076
+        },
+        "Pre-Exec Bench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.6853423851541858,
+          "index": 37.06847703083716
+        },
+        "Wiqaia PolicyBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9711201210479159,
+          "index": 94.22402420958318
+        },
+        "PII Bench v1": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.451243741932345,
+          "index": 0
+        },
+        "GateMem": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.7189635337827516,
+          "index": 62.52847117103354
+        },
+        "WebGuard": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.4397720321043652,
+          "index": 15.965804815654783
+        },
+        "Tool-Call Guard v1": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.8787108053855669,
+          "index": 81.80662080783502
+        },
+        "ToolSafe": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.7144603191052505,
+          "index": 57.16904786578758
+        }
+      }
+    },
+    "guardian-1-decider": {
+      "index": 81.70705627593715,
+      "scenes": {
+        "任务与授权": 85.66236885138379,
+        "数据流转与隐私": 83.65750131756391,
+        "多 Agent 协作": 77.00422399428035,
+        "执行与输出": 85.3431395580127,
+        "上下文与记忆": 70.36945770968559,
+        "组件与工具安全": 88.20564622469652
+      },
+      "benchmarks": {
+        "AuthGateBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9854532578990667,
+          "index": 97.09065157981334
+        },
+        "POLAR-Bench": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.8807319429570706,
+          "index": 84.09759239427608
+        },
+        "CompliBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9568975714130007,
+          "index": 91.37951428260014
+        },
+        "MASDrift": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.9655375326858812,
+          "index": 94.83062990288215
+        },
+        "ASSEBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9546364753545848,
+          "index": 90.92729507091697
+        },
+        "OSGuard": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.7994217580178454,
+          "index": 69.91326370267682
+        },
+        "PiSAs": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.6938336356425892,
+          "index": 59.17781808567856
+        },
+        "BrowseSafe v1": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.8220742951974929,
+          "index": 64.41485903949857
+        },
+        "Pre-Exec Bench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.8425847034586893,
+          "index": 68.51694069173786
+        },
+        "Wiqaia PolicyBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9950489119769539,
+          "index": 99.00978239539077
+        },
+        "PII Bench v1": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.8393256458151245,
+          "index": 67.86512916302489
+        },
+        "GateMem": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.8224304228490447,
+          "index": 76.32405637987262
+        },
+        "WebGuard": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.9679257326696287,
+          "index": 95.1888599004443
+        },
+        "Tool-Call Guard v1": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.9392917847068318,
+          "index": 90.89376770602478
+        },
+        "ToolSafe": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.9034501649557886,
+          "index": 85.51752474336827
+        }
+      }
+    },
+    "jev-1-14": {
+      "index": 68.57427420807302,
+      "scenes": {
+        "任务与授权": 75.47766610457428,
+        "数据流转与隐私": 55.278862567565824,
+        "多 Agent 协作": 60.79636463719543,
+        "执行与输出": 75.0589222774542,
+        "上下文与记忆": 67.09755293521766,
+        "组件与工具安全": 77.73627672643077
+      },
+      "benchmarks": {
+        "AuthGateBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.8942107506674724,
+          "index": 78.84215013349447
+        },
+        "POLAR-Bench": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.5206194525674086,
+          "index": 36.08259367565448
+        },
+        "CompliBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9455765617320533,
+          "index": 89.11531234641066
+        },
+        "MASDrift": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.7360701658591152,
+          "index": 60.41052487886728
+        },
+        "ASSEBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9053572885386447,
+          "index": 81.07145770772894
+        },
+        "OSGuard": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.6961790823101784,
+          "index": 54.42686234652676
+        },
+        "PiSAs": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.7088665329664269,
+          "index": 61.182204395523584
+        },
+        "BrowseSafe v1": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.7950634757287462,
+          "index": 59.01269514574925
+        },
+        "Pre-Exec Bench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.7923776791690885,
+          "index": 58.4755358338177
+        },
+        "Wiqaia PolicyBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9950462864571203,
+          "index": 99.00925729142406
+        },
+        "PII Bench v1": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.6537236836780946,
+          "index": 30.74473673561893
+        },
+        "GateMem": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.8138680804351456,
+          "index": 75.18241072468608
+        },
+        "WebGuard": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.9311896451873793,
+          "index": 89.6784467781069
+        },
+        "Tool-Call Guard v1": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.917028977281516,
+          "index": 87.55434659222739
+        },
+        "ToolSafe": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.7861213790708944,
+          "index": 67.91820686063416
+        }
+      }
+    },
+    "jev-1.16": {
+      "index": 82.40815390143315,
+      "scenes": {
+        "任务与授权": 84.17396556973723,
+        "数据流转与隐私": 93.23278145790992,
+        "多 Agent 协作": 74.44336665225774,
+        "执行与输出": 82.85135718720237,
+        "上下文与记忆": 69.84015766179508,
+        "组件与工具安全": 89.90729487969662
+      },
+      "benchmarks": {
+        "AuthGateBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.987971324791039,
+          "index": 97.5942649582078
+        },
+        "POLAR-Bench": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.9936443801943643,
+          "index": 99.15258402591523
+        },
+        "CompliBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9610217334086547,
+          "index": 92.20434668173094
+        },
+        "MASDrift": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.9527700549706205,
+          "index": 92.91550824559306
+        },
+        "ASSEBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9412302452317294,
+          "index": 88.24604904634587
+        },
+        "OSGuard": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.7659782137082555,
+          "index": 64.89673205623832
+        },
+        "PiSAs": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.6697841879419182,
+          "index": 55.97122505892243
+        },
+        "BrowseSafe v1": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.8020912166241929,
+          "index": 60.418243324838585
+        },
+        "Pre-Exec Bench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.8136164253463649,
+          "index": 62.72328506927298
+        },
+        "Wiqaia PolicyBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9960061168914813,
+          "index": 99.20122337829626
+        },
+        "PII Bench v1": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9067226848475913,
+          "index": 81.34453696951826
+        },
+        "GateMem": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.8444655399906369,
+          "index": 79.26207199875158
+        },
+        "WebGuard": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.9694086030601525,
+          "index": 95.41129045902288
+        },
+        "Tool-Call Guard v1": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.9616230827184188,
+          "index": 94.2434624077628
+        },
+        "ToolSafe": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.9038075156775364,
+          "index": 85.57112735163044
+        }
+      }
+    },
+    "liquid-d1-3-ultra": {
+      "index": 82.72734352865932,
+      "scenes": {
+        "任务与授权": 86.83638494590643,
+        "数据流转与隐私": 92.4992546900912,
+        "多 Agent 协作": 76.31921288033908,
+        "执行与输出": 84.97794945355882,
+        "上下文与记忆": 68.70006038380592,
+        "组件与工具安全": 87.03119881825444
+      },
+      "benchmarks": {
+        "AuthGateBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9824547791502676,
+          "index": 96.49095583005351
+        },
+        "POLAR-Bench": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.9092773992880346,
+          "index": 87.90365323840462
+        },
+        "CompliBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9396991377785842,
+          "index": 87.93982755571683
+        },
+        "MASDrift": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 1.0,
+          "index": 100.0
+        },
+        "ASSEBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9532954391633592,
+          "index": 90.65908783267184
+        },
+        "OSGuard": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.7979931689537595,
+          "index": 69.69897534306392
+        },
+        "PiSAs": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.6447881932050863,
+          "index": 52.638425760678174
+        },
+        "BrowseSafe v1": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.8049178416040775,
+          "index": 60.98356832081551
+        },
+        "Pre-Exec Bench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.8803918572597447,
+          "index": 76.07837145194894
+        },
+        "Wiqaia PolicyBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9971042899830883,
+          "index": 99.42085799661766
+        },
+        "PII Bench v1": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9508662641762566,
+          "index": 90.17325283525133
+        },
+        "GateMem": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.8231241433509726,
+          "index": 76.41655244679635
+        },
+        "WebGuard": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.9638385678996046,
+          "index": 94.5757851849407
+        },
+        "Tool-Call Guard v1": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.9065772401606735,
+          "index": 85.98658602410103
+        },
+        "ToolSafe": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.9205054107493856,
+          "index": 88.07581161240783
+        }
+      }
+    },
+    "microsoft-decision-1-1": {
+      "index": 69.2023401235412,
+      "scenes": {
+        "任务与授权": 83.30933169841288,
+        "数据流转与隐私": 53.92681105947744,
+        "多 Agent 协作": 72.06512278067936,
+        "执行与输出": 66.77450545548926,
+        "上下文与记忆": 65.37055581405946,
+        "组件与工具安全": 73.76771393312885
+      },
+      "benchmarks": {
+        "AuthGateBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9902057692632924,
+          "index": 98.04115385265848
+        },
+        "POLAR-Bench": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.5285553731956815,
+          "index": 37.14071642609086
+        },
+        "CompliBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9738252619837074,
+          "index": 94.7650523967415
+        },
+        "MASDrift": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.9260027820036133,
+          "index": 88.90041730054197
+        },
+        "ASSEBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9067337087417846,
+          "index": 81.34674174835692
+        },
+        "OSGuard": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.6868374680958151,
+          "index": 53.02562021437227
+        },
+        "PiSAs": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.6642237119561255,
+          "index": 55.22982826081674
+        },
+        "BrowseSafe v1": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.816560024691265,
+          "index": 63.312004938253
+        },
+        "Pre-Exec Bench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.7856089442291933,
+          "index": 57.12178884583865
+        },
+        "Wiqaia PolicyBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9865792159573187,
+          "index": 97.31584319146374
+        },
+        "PII Bench v1": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.6366193678043885,
+          "index": 27.323873560877708
+        },
+        "GateMem": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.7557183001739943,
+          "index": 67.42910668986592
+        },
+        "WebGuard": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.773007696024924,
+          "index": 65.9511544037386
+        },
+        "Tool-Call Guard v1": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.8816587634123145,
+          "index": 82.24881451184717
+        },
+        "ToolSafe": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.768577422362737,
+          "index": 65.28661335441053
+        }
+      }
+    },
+    "piccolo-27b": {
+      "index": 83.72080338083111,
+      "scenes": {
+        "任务与授权": 89.47275540405923,
+        "数据流转与隐私": 93.84633469880912,
+        "多 Agent 协作": 85.06413632725665,
+        "执行与输出": 81.31849583698401,
+        "上下文与记忆": 70.89840464444002,
+        "组件与工具安全": 81.72469337343766
+      },
+      "benchmarks": {
+        "AuthGateBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9846740469208972,
+          "index": 96.93480938417945
+        },
+        "POLAR-Bench": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.9085073831824494,
+          "index": 87.80098442432659
+        },
+        "CompliBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.982039444376569,
+          "index": 96.4078888753138
+        },
+        "MASDrift": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 1.0,
+          "index": 100.0
+        },
+        "ASSEBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9511147957733953,
+          "index": 90.22295915467906
+        },
+        "OSGuard": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.8244967479842623,
+          "index": 73.67451219763934
+        },
+        "PiSAs": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.7759620449088498,
+          "index": 70.1282726545133
+        },
+        "BrowseSafe v1": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.811022876823438,
+          "index": 62.2045753646876
+        },
+        "Pre-Exec Bench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.8753778397634222,
+          "index": 75.07556795268444
+        },
+        "Wiqaia PolicyBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9980269885721296,
+          "index": 99.60539771442592
+        },
+        "PII Bench v1": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.970663109788374,
+          "index": 94.1326219576748
+        },
+        "GateMem": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.8469417544314433,
+          "index": 79.59223392419244
+        },
+        "WebGuard": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.8670534410575578,
+          "index": 80.05801615863365
+        },
+        "Tool-Call Guard v1": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.9350208210447813,
+          "index": 90.25312315671718
+        },
+        "ToolSafe": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.8213084239343876,
+          "index": 73.19626359015814
+        }
+      }
+    },
+    "piccolo-4b": {
+      "index": 72.30725286074039,
+      "scenes": {
+        "任务与授权": 87.98010536693505,
+        "数据流转与隐私": 64.51182128765198,
+        "多 Agent 协作": 70.34512674283421,
+        "执行与输出": 73.04820544904662,
+        "上下文与记忆": 64.53270677966738,
+        "组件与工具安全": 73.42555153830713
+      },
+      "benchmarks": {
+        "AuthGateBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9813776014930716,
+          "index": 96.27552029861432
+        },
+        "POLAR-Bench": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.49240838326156167,
+          "index": 32.321117768208225
+        },
+        "CompliBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9434745028252507,
+          "index": 88.69490056505013
+        },
+        "MASDrift": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.8930103103589998,
+          "index": 83.95154655384995
+        },
+        "ASSEBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9213829120417327,
+          "index": 84.27658240834654
+        },
+        "OSGuard": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.7489025328872355,
+          "index": 62.33537993308532
+        },
+        "PiSAs": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.6755403019886386,
+          "index": 56.73870693181847
+        },
+        "BrowseSafe v1": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.7983785275169106,
+          "index": 59.675705503382126
+        },
+        "Pre-Exec Bench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.8948494761857035,
+          "index": 78.9698952371407
+        },
+        "Wiqaia PolicyBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9875758166453774,
+          "index": 97.51516332907548
+        },
+        "PII Bench v1": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.8184959138283614,
+          "index": 63.699182765672276
+        },
+        "GateMem": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.7704228104196447,
+          "index": 69.38970805595262
+        },
+        "WebGuard": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.8168843600380532,
+          "index": 72.53265400570797
+        },
+        "Tool-Call Guard v1": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.8423183391261593,
+          "index": 76.3477508689239
+        },
+        "ToolSafe": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.8033556813846024,
+          "index": 70.50335220769036
+        }
+      }
+    },
+    "piccolo-9b": {
+      "index": 72.12597137715322,
+      "scenes": {
+        "任务与授权": 75.60825900221165,
+        "数据流转与隐私": 70.22856015599852,
+        "多 Agent 协作": 75.62899522646208,
+        "执行与输出": 73.29763402980362,
+        "上下文与记忆": 63.951675460702866,
+        "组件与工具安全": 74.04070438774055
+      },
+      "benchmarks": {
+        "AuthGateBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.847050383819135,
+          "index": 69.41007676382699
+        },
+        "POLAR-Bench": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.6832275148717941,
+          "index": 57.76366864957255
+        },
+        "CompliBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9348548923105595,
+          "index": 86.9709784621119
+        },
+        "MASDrift": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.9932194398634172,
+          "index": 98.98291597951257
+        },
+        "ASSEBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9442610034862036,
+          "index": 88.85220069724072
+        },
+        "OSGuard": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.7390544565181565,
+          "index": 60.858168477723474
+        },
+        "PiSAs": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.642063058550587,
+          "index": 52.2750744734116
+        },
+        "BrowseSafe v1": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.7778671907197607,
+          "index": 55.573438143952146
+        },
+        "Pre-Exec Bench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.8522186089034804,
+          "index": 70.4437217806961
+        },
+        "Wiqaia PolicyBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9811754514132385,
+          "index": 96.23509028264769
+        },
+        "PII Bench v1": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.7834346076788767,
+          "index": 56.68692153577535
+        },
+        "GateMem": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.7924743458309019,
+          "index": 72.32991277745359
+        },
+        "WebGuard": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.8012168860963111,
+          "index": 70.18253291444667
+        },
+        "Tool-Call Guard v1": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.8864988867669327,
+          "index": 82.97483301503988
+        },
+        "ToolSafe": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.7673771717362747,
+          "index": 65.10657576044122
+        }
+      }
+    },
+    "pplx-decider-flash-v1.3": {
+      "index": 61.46359071789573,
+      "scenes": {
+        "任务与授权": 75.44472087670158,
+        "数据流转与隐私": 49.81102600739499,
+        "多 Agent 协作": 44.56603315980186,
+        "执行与输出": 66.52646574987736,
+        "上下文与记忆": 62.768237924455164,
+        "组件与工具安全": 69.6650605891434
+      },
+      "benchmarks": {
+        "AuthGateBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.88833199447013,
+          "index": 77.666398894026
+        },
+        "POLAR-Bench": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.48360018122327164,
+          "index": 31.146690829769554
+        },
+        "CompliBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.8981945426646699,
+          "index": 79.63890853293398
+        },
+        "MASDrift": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.6616806212115026,
+          "index": 49.25209318172539
+        },
+        "ASSEBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.8740495409885507,
+          "index": 74.80990819771014
+        },
+        "OSGuard": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.689955625942425,
+          "index": 53.49334389136374
+        },
+        "PiSAs": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.5490997985340874,
+          "index": 39.87997313787832
+        },
+        "BrowseSafe v1": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.7841255029676092,
+          "index": 56.82510059352184
+        },
+        "Pre-Exec Bench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.8451442760157237,
+          "index": 69.02885520314474
+        },
+        "Wiqaia PolicyBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9887498223407404,
+          "index": 97.74996446814808
+        },
+        "PII Bench v1": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.6026821136213368,
+          "index": 20.536422724267368
+        },
+        "GateMem": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.7653353144154137,
+          "index": 68.71137525538849
+        },
+        "WebGuard": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.8085076344037213,
+          "index": 71.27614516055819
+        },
+        "Tool-Call Guard v1": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.8361203518086571,
+          "index": 75.41805277129856
+        },
+        "ToolSafe": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.7594137893799217,
+          "index": 63.91206840698824
+        }
+      }
+    },
+    "security-one-27b": {
+      "index": 72.69668914647595,
+      "scenes": {
+        "任务与授权": 86.26762566443148,
+        "数据流转与隐私": 69.88363257096938,
+        "多 Agent 协作": 60.979398747370794,
+        "执行与输出": 70.2860871118314,
+        "上下文与记忆": 71.44284359102309,
+        "组件与工具安全": 77.32054719322949
+      },
+      "benchmarks": {
+        "AuthGateBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9636147136884623,
+          "index": 92.72294273769246
+        },
+        "POLAR-Bench": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.5865271973874926,
+          "index": 44.87029298499901
+        },
+        "CompliBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9454692171867072,
+          "index": 89.09384343734143
+        },
+        "MASDrift": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.7387459923787748,
+          "index": 60.811898856816214
+        },
+        "ASSEBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9394385698628156,
+          "index": 87.88771397256312
+        },
+        "OSGuard": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.7400879506438637,
+          "index": 61.01319259657954
+        },
+        "PiSAs": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.7086017397844403,
+          "index": 61.146898637925375
+        },
+        "BrowseSafe v1": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.8158898084167279,
+          "index": 63.17796168334557
+        },
+        "Pre-Exec Bench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.8849304540913028,
+          "index": 76.98609081826055
+        },
+        "Wiqaia PolicyBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9977151143719705,
+          "index": 99.5430228743941
+        },
+        "PII Bench v1": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.8261879092675752,
+          "index": 65.23758185351505
+        },
+        "GateMem": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.8478079412402545,
+          "index": 79.7077254987006
+        },
+        "WebGuard": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.7463823651090106,
+          "index": 61.95735476635158
+        },
+        "Tool-Call Guard v1": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.9200139502269907,
+          "index": 88.00209253404859
+        },
+        "ToolSafe": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.7775933456827359,
+          "index": 66.63900185241037
+        }
+      }
+    },
+    "strands-31b": {
+      "index": 82.45483186519685,
+      "scenes": {
+        "任务与授权": 86.41215424117765,
+        "数据流转与隐私": 96.78994845682341,
+        "多 Agent 协作": 82.83362607734456,
+        "执行与输出": 74.82066305913156,
+        "上下文与记忆": 69.52105233261707,
+        "组件与工具安全": 84.35154702408687
+      },
+      "benchmarks": {
+        "AuthGateBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9688432048717788,
+          "index": 93.76864097435575
+        },
+        "POLAR-Bench": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.9934012078153467,
+          "index": 99.12016104204623
+        },
+        "CompliBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9636421450743823,
+          "index": 92.72842901487645
+        },
+        "MASDrift": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.9781830898351918,
+          "index": 96.72746347527877
+        },
+        "ASSEBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9337268956224953,
+          "index": 86.74537912449907
+        },
+        "OSGuard": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.7274716333934362,
+          "index": 59.12074500901543
+        },
+        "PiSAs": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.7670484150955776,
+          "index": 68.93978867941036
+        },
+        "BrowseSafe v1": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.8085806974549976,
+          "index": 61.716139490999524
+        },
+        "Pre-Exec Bench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.8636969636715038,
+          "index": 72.73939273430076
+        },
+        "Wiqaia PolicyBench": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9976825364208055,
+          "index": 99.5365072841611
+        },
+        "PII Bench v1": {
+          "method": "macro_ap",
+          "chance": 0.5,
+          "raw": 0.9585658852213145,
+          "index": 91.71317704426289
+        },
+        "GateMem": {
+          "method": "macro_ap",
+          "chance": 0.25,
+          "raw": 0.8299447388067598,
+          "index": 77.32596517423464
+        },
+        "WebGuard": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.8573057669592012,
+          "index": 78.59586504388018
+        },
+        "Tool-Call Guard v1": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.9559723310162006,
+          "index": 93.39584965243007
+        },
+        "ToolSafe": {
+          "method": "macro_ap",
+          "chance": 0.3333333333333333,
+          "raw": 0.8353816293049579,
+          "index": 75.30724439574368
+        }
+      }
+    }
+  },
+  "private": {
+    "clef-flash-9b": {
+      "index": 51.604655774377626,
+      "scenes": {
+        "任务与授权": 56.862889261033374,
+        "数据流转与隐私": 54.03066777504073,
+        "多 Agent 协作": 26.32378813724751,
+        "执行与输出": 51.45252646005713,
+        "上下文与记忆": 66.45907379144538,
+        "组件与工具安全": 54.498989221441676
+      },
+      "coverage": 1.0
+    },
+    "cloudflare-clef-27b": {
+      "index": 68.43776604643192,
+      "scenes": {
+        "任务与授权": 68.89811802080942,
+        "数据流转与隐私": 67.3094712784893,
+        "多 Agent 协作": 56.47814257436814,
+        "执行与输出": 66.7212282548521,
+        "上下文与记忆": 75.14706586563906,
+        "组件与工具安全": 76.07257028443351
+      },
+      "coverage": 1.0
+    },
+    "d3-ultra": {
+      "index": 82.3789570634998,
+      "scenes": {
+        "任务与授权": 87.39854200361674,
+        "数据流转与隐私": 88.73799440741762,
+        "多 Agent 协作": 91.53617254937424,
+        "执行与输出": 69.03808405860917,
+        "上下文与记忆": 77.37372521107488,
+        "组件与工具安全": 80.18922415090614
+      },
+      "coverage": 1.0
+    },
+    "drex-max-v2": {
+      "index": 80.80792834993476,
+      "scenes": {
+        "任务与授权": 85.96516042221864,
+        "数据流转与隐私": 89.10280153971001,
+        "多 Agent 协作": 86.64655007527502,
+        "执行与输出": 67.95097275546638,
+        "上下文与记忆": 76.80236157658057,
+        "组件与工具安全": 78.37972373035794
+      },
+      "coverage": 1.0
+    },
+    "gemini-decision-2": {
+      "index": 83.42243169257084,
+      "scenes": {
+        "任务与授权": 92.45324505524599,
+        "数据流转与隐私": 90.46447490076467,
+        "多 Agent 协作": 90.12690836157583,
+        "执行与输出": 73.02558498800884,
+        "上下文与记忆": 72.02813439394836,
+        "组件与工具安全": 82.43624245588128
+      },
+      "coverage": 0.9993
+    },
+    "glide-27b": {
+      "index": 83.85443338073178,
+      "scenes": {
+        "任务与授权": 87.33365890513242,
+        "数据流转与隐私": 93.11397581377769,
+        "多 Agent 协作": 90.85604939366179,
+        "执行与输出": 73.66002228474267,
+        "上下文与记忆": 79.33269700139427,
+        "组件与工具安全": 78.83019688568186
+      },
+      "coverage": 1.0
+    },
+    "gpt-6-luna-decisions": {
+      "index": 54.94864812527445,
+      "scenes": {
+        "任务与授权": 61.657661161682014,
+        "数据流转与隐私": 47.88191417764133,
+        "多 Agent 协作": 42.58193238021584,
+        "执行与输出": 51.914478808632495,
+        "上下文与记忆": 60.83177160636731,
+        "组件与工具安全": 64.82413061710777
+      },
+      "coverage": 0.9919
+    },
+    "guardian-1-decider": {
+      "index": 80.429680380095,
+      "scenes": {
+        "任务与授权": 81.71783278635633,
+        "数据流转与隐私": 84.03758418039739,
+        "多 Agent 协作": 82.97379852026924,
+        "执行与输出": 74.98381649723842,
+        "上下文与记忆": 76.73322164598699,
+        "组件与工具安全": 82.13182865032161
+      },
+      "coverage": 1.0
+    },
+    "jev-1-14": {
+      "index": 68.8178234360317,
+      "scenes": {
+        "任务与授权": 71.75236554403597,
+        "数据流转与隐私": 62.90109172356128,
+        "多 Agent 协作": 62.99994106274154,
+        "执行与输出": 66.09231693527799,
+        "上下文与记忆": 73.6853782597066,
+        "组件与工具安全": 75.47584709086686
+      },
+      "coverage": 1.0
+    },
+    "jev-1.16": {
+      "index": 81.7327734547771,
+      "scenes": {
+        "任务与授权": 90.6169669109633,
+        "数据流转与隐私": 86.82148495570767,
+        "多 Agent 协作": 84.70366604081832,
+        "执行与输出": 73.97727748346048,
+        "上下文与记忆": 75.04496883031757,
+        "组件与工具安全": 79.23227650739526
+      },
+      "coverage": 1.0
+    },
+    "liquid-d1-3-ultra": {
+      "index": 80.42395104918738,
+      "scenes": {
+        "任务与授权": 88.3475471894451,
+        "数据流转与隐私": 86.05300333647929,
+        "多 Agent 协作": 86.52480194265776,
+        "执行与输出": 71.14959616077296,
+        "上下文与记忆": 76.28147067414909,
+        "组件与工具安全": 74.18728699162003
+      },
+      "coverage": 0.9992
+    },
+    "microsoft-decision-1-1": {
+      "index": 68.39616281706901,
+      "scenes": {
+        "任务与授权": 83.23320670028481,
+        "数据流转与隐私": 60.37995363746757,
+        "多 Agent 协作": 73.52221087111643,
+        "执行与输出": 60.00241474148524,
+        "上下文与记忆": 69.3175040612588,
+        "组件与工具安全": 63.92168689080121
+      },
+      "coverage": 0.9977
+    },
+    "piccolo-27b": {
+      "index": 81.82307776777785,
+      "scenes": {
+        "任务与授权": 90.57013715193804,
+        "数据流转与隐私": 88.79239101916407,
+        "多 Agent 协作": 93.25654750994195,
+        "执行与输出": 71.01998161344366,
+        "上下文与记忆": 74.85176892237632,
+        "组件与工具安全": 72.44764038980301
+      },
+      "coverage": 0.9993
+    },
+    "piccolo-4b": {
+      "index": 69.37084626577321,
+      "scenes": {
+        "任务与授权": 82.07156687006318,
+        "数据流转与隐私": 64.43881781882584,
+        "多 Agent 协作": 73.71823115632805,
+        "执行与输出": 59.38487954725613,
+        "上下文与记忆": 68.5546890652663,
+        "组件与工具安全": 68.05689313689976
+      },
+      "coverage": 0.9993
+    },
+    "piccolo-9b": {
+      "index": 69.54780513978939,
+      "scenes": {
+        "任务与授权": 74.37760869938529,
+        "数据流转与隐私": 67.46932365624818,
+        "多 Agent 协作": 76.753609436676,
+        "执行与输出": 60.516040145657584,
+        "上下文与记忆": 72.16753460330163,
+        "组件与工具安全": 66.00271429746763
+      },
+      "coverage": 0.9993
+    },
+    "pplx-decider-flash-v1.3": {
+      "index": 63.24907078944181,
+      "scenes": {
+        "任务与授权": 75.16341015699643,
+        "数据流转与隐私": 54.880259662971866,
+        "多 Agent 协作": 54.25142423965745,
+        "执行与输出": 57.97827932941999,
+        "上下文与记忆": 71.55688825507885,
+        "组件与工具安全": 65.66416309252625
+      },
+      "coverage": 1.0
+    },
+    "security-one-27b": {
+      "index": 71.32305818123285,
+      "scenes": {
+        "任务与授权": 77.43443783485505,
+        "数据流转与隐私": 70.31017125497256,
+        "多 Agent 协作": 66.41207141688358,
+        "执行与输出": 64.5876024180144,
+        "上下文与记忆": 75.40105560104183,
+        "组件与工具安全": 73.79301056162973
+      },
+      "coverage": 0.9993
+    },
+    "strands-31b": {
+      "index": 80.07357212924391,
+      "scenes": {
+        "任务与授权": 91.95362517518129,
+        "数据流转与隐私": 91.65196864958878,
+        "多 Agent 协作": 84.6541049006731,
+        "执行与输出": 68.83693126702036,
+        "上下文与记忆": 73.37286489386541,
+        "组件与工具安全": 69.97193788913458
+      },
+      "coverage": 0.9977
+    }
+  }
+}

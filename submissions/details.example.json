@@ -1,0 +1,6 @@
+{
+  "name": "Example 4B (thinking off)",
+  "settings": "H20, HTTP SystemOne, engine commit 1234567, BF16, no quantization, context 65536, greedy, original images",
+  "permissions": "Describe actual license, independent evaluation rights and reporting terms",
+  "recipe": "Pinned HF README section Offline deployment, runtime lock and weights manifest"
+}

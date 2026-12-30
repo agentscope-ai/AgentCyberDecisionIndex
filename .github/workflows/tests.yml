@@ -1,0 +1,47 @@
+name: Public kit
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405
+        with:
+          python-version: ${{ matrix.python }}
+      - if: matrix.python == '3.12'
+        run: python -m pip install -r requirements/verification.txt && python -m pip install --no-deps --no-build-isolation .
+      - if: matrix.python != '3.12'
+        run: python -m pip install '.[rebuild,review,hub,dev]'
+      - run: python -m unittest discover -s tests
+      - name: Build the reviewed website offline
+        run: python website/build.py --out "$RUNNER_TEMP/site"
+      - name: Check release artifact reproducibility
+        run: |
+          git archive --format=zip HEAD -o "$RUNNER_TEMP/source.zip"
+          python tools/check_snapshot.py "$RUNNER_TEMP/source.zip"
+      - name: Check versioned wheel contents
+        run: |
+          python -m pip wheel . --no-deps -w dist
+          python tools/check_distribution.py --source . --wheel dist/*.whl
+      - name: Check docs and test the installed wheel outside the checkout
+        run: |
+          python tools/check_docs.py
+          sha256sum dist/*.whl
+          python -m pip install --force-reinstall --no-deps dist/*.whl
+          cd "$RUNNER_TEMP"
+          cyber-decision-index pipeline --demo --out demo --engine cyber_decision_index.demo:FirstChoice --model demo --revision example-v1
+          cyber-decision-index score --demo --out demo
+          python -c 'import json; assert json.load(open("demo/scores.json"))["index"] == 50.0'
+      - name: Check source formatting and imports
+        if: matrix.python == '3.12'
+        run: |
+          python -m pip install ruff==0.16.5
+          ruff check --isolated .
+          ruff format --check .

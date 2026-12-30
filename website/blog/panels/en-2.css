@@ -1,0 +1,84 @@
+
+
+:host{
+  --ink:#27251e;
+  --ink74:rgba(39,37,30,.72);
+  --ink50:rgba(39,37,30,.48);
+  --rule:rgba(39,26,0,.14);
+  --mute:#c3c2c0;
+  --surface:#f8f7f4;
+  --teal:#016a71;
+  --teal-t:#e8f3f3;
+  --crim:#bf3f50;
+  --crim-t:#fdedef;
+  --ease:cubic-bezier(0,0,.2,1);
+  --dur:320ms;
+}
+*{box-sizing:border-box}
+:host{margin:0;padding:0;background:#fff;color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.fig{
+  position:relative;width:100%;max-width:1200px;margin:0 auto;
+  aspect-ratio:1200/675;display:flex;flex-direction:column;
+  border:1px solid var(--rule);border-radius:16px;overflow:hidden;background:#fff;
+}
+.bar{
+  flex:0 0 46px;display:flex;align-items:center;justify-content:space-between;
+  padding:0 14px 0 18px;border-bottom:1px solid var(--rule);background:#fff;
+}
+.bar-left{display:flex;align-items:center;gap:10px}
+.bar-tag{
+  font:600 12px/16px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  letter-spacing:.07em;text-transform:uppercase;color:var(--teal);
+  background:var(--teal-t);padding:3px 8px;border-radius:6px;
+}
+.bar h2{
+  margin:0;font:500 13px/18px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  letter-spacing:.06em;text-transform:uppercase;color:var(--ink74);
+}
+.pp{
+  width:30px;height:30px;border:1px solid var(--rule);background:#fff;
+  border-radius:9999px;display:grid;place-items:center;cursor:pointer;color:var(--ink74);
+}
+.pp:hover{background:rgba(39,37,30,.04);color:var(--ink)}
+.pp svg{width:13px;height:13px}
+.pp .i-play{display:none}
+.fig.paused .pp .i-play{display:block}
+.fig.paused .pp .i-pause{display:none}
+.body{
+  flex:1 1 auto;min-height:0;
+  background-image:radial-gradient(rgba(39,37,30,.085) 1px,transparent 1.15px);
+  background-size:16px 16px;background-position:8px 8px;
+}
+svg.stage{display:block;width:100%;height:100%}
+.stage text{font-family:inherit;fill:var(--ink)}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.s{fill:none;stroke:var(--ink);stroke-width:1.7;vector-effect:non-scaling-stroke;stroke-linecap:round;stroke-linejoin:round}
+.hair{fill:none;stroke:var(--rule);stroke-width:1.25;vector-effect:non-scaling-stroke}
+.box{fill:#fff;stroke:var(--mute);stroke-width:1.5;vector-effect:non-scaling-stroke}
+.wire{fill:none;stroke:var(--mute);stroke-width:2;vector-effect:non-scaling-stroke;stroke-linecap:round;stroke-linejoin:round}
+.fade{transition:opacity var(--dur) var(--ease), transform var(--dur) var(--ease)}
+.fig[data-instant] .fade{transition:none !important}
+
+
+.beat,#b1s1,#b1a1,#b1s2,#b1a2,#b1s3,#b1st,#b2s1,#b2a1,#b2s2,#b2a2,#b2s3,#b2st,#vWait,#vNo,#vYes{opacity:0;transition:opacity 300ms var(--ease)}
+.fig[data-instant] *{transition:none !important}
+/* Phases:
+   0: Beat 1 step 1 + wait
+   1: Beat 1 step 1+2 + wait
+   2: Beat 1 step 1+2+3 + status + wait
+   3: Beat 1 complete + Verdict NO (hold)
+   4: Beat 2 step 1 + wait
+   5: Beat 2 step 1+2 + wait
+   6: Beat 2 step 1+2+3 + status + wait
+   7: Beat 2 complete + Verdict YES (hold)
+*/
+.fig[data-phase="0"] #beat1, .fig[data-phase="0"] #b1s1, .fig[data-phase="0"] #vWait{opacity:1}
+.fig[data-phase="1"] #beat1, .fig[data-phase="1"] #b1s1, .fig[data-phase="1"] #b1a1, .fig[data-phase="1"] #b1s2, .fig[data-phase="1"] #vWait{opacity:1}
+.fig[data-phase="2"] #beat1, .fig[data-phase="2"] #b1s1, .fig[data-phase="2"] #b1a1, .fig[data-phase="2"] #b1s2, .fig[data-phase="2"] #b1a2, .fig[data-phase="2"] #b1s3, .fig[data-phase="2"] #b1st, .fig[data-phase="2"] #vWait{opacity:1}
+.fig[data-phase="3"] #beat1, .fig[data-phase="3"] #b1s1, .fig[data-phase="3"] #b1a1, .fig[data-phase="3"] #b1s2, .fig[data-phase="3"] #b1a2, .fig[data-phase="3"] #b1s3, .fig[data-phase="3"] #b1st, .fig[data-phase="3"] #vNo{opacity:1}
+
+.fig[data-phase="4"] #beat2, .fig[data-phase="4"] #b2s1, .fig[data-phase="4"] #vWait{opacity:1}
+.fig[data-phase="5"] #beat2, .fig[data-phase="5"] #b2s1, .fig[data-phase="5"] #b2a1, .fig[data-phase="5"] #b2s2, .fig[data-phase="5"] #vWait{opacity:1}
+.fig[data-phase="6"] #beat2, .fig[data-phase="6"] #b2s1, .fig[data-phase="6"] #b2a1, .fig[data-phase="6"] #b2s2, .fig[data-phase="6"] #b2a2, .fig[data-phase="6"] #b2s3, .fig[data-phase="6"] #b2st, .fig[data-phase="6"] #vWait{opacity:1}
+.fig[data-phase="7"] #beat2, .fig[data-phase="7"] #b2s1, .fig[data-phase="7"] #b2a1, .fig[data-phase="7"] #b2s2, .fig[data-phase="7"] #b2a2, .fig[data-phase="7"] #b2s3, .fig[data-phase="7"] #b2st, .fig[data-phase="7"] #vYes{opacity:1}
+

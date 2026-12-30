@@ -1,0 +1,89 @@
+[
+  {
+    "title": "S1 Task Authorization",
+    "style": "en-1.css",
+    "markup": "en-1.html",
+    "duration": 9400,
+    "frames": [
+      [0, 0],
+      [700, 1],
+      [1600, 2],
+      [4700, 3],
+      [5700, 4]
+    ]
+  },
+  {
+    "title": "S2 Context & Memory",
+    "style": "en-2.css",
+    "markup": "en-2.html",
+    "duration": 11000,
+    "frames": [
+      [0, 0],
+      [650, 1],
+      [1300, 2],
+      [2000, 3],
+      [4800, 4],
+      [5500, 5],
+      [6200, 6],
+      [7000, 7]
+    ]
+  },
+  {
+    "title": "S3 Tools & Components",
+    "style": "en-1.css",
+    "markup": "en-3.html",
+    "duration": 9400,
+    "frames": [
+      [0, 0],
+      [700, 1],
+      [1600, 2],
+      [4700, 3],
+      [5700, 4]
+    ]
+  },
+  {
+    "title": "S4 Data & Privacy",
+    "style": "en-1.css",
+    "markup": "en-4.html",
+    "duration": 9400,
+    "frames": [
+      [0, 0],
+      [700, 1],
+      [1600, 2],
+      [4700, 3],
+      [5700, 4]
+    ]
+  },
+  {
+    "title": "S5 Execution & Output",
+    "style": "en-2.css",
+    "markup": "en-5.html",
+    "duration": 11000,
+    "frames": [
+      [0, 0],
+      [650, 1],
+      [1300, 2],
+      [2000, 3],
+      [4800, 4],
+      [5500, 5],
+      [6200, 6],
+      [7000, 7]
+    ]
+  },
+  {
+    "title": "S6 Multi-Agent Collaboration",
+    "style": "en-2.css",
+    "markup": "en-6.html",
+    "duration": 11000,
+    "frames": [
+      [0, 0],
+      [650, 1],
+      [1300, 2],
+      [2000, 3],
+      [4800, 4],
+      [5500, 5],
+      [6200, 6],
+      [7000, 7]
+    ]
+  }
+]

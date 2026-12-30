@@ -1,0 +1,110 @@
+<div class="readingLayout"><aside class="methodMenu" aria-label="On this page"><div class="tocHeading">On this page</div><a class="entry" href="#blog-framework">Overview &amp; Leaderboard</a><a class="entry" href="#blog-construction">1. How We Built the Index</a><a class="subentry" href="#blog-scenarios">Six Runtime Security Scenarios</a><a class="subentry" href="#blog-reconstruction">From Heterogeneous Datasets to a Unified Suite</a><a class="subentry" href="#blog-scoring">Metric Design</a><a class="entry" href="#blog-efficiency">2. Beyond Effectiveness: Latency &amp; Cost</a><a class="subentry" href="#blog-latency">Latency vs. Effectiveness</a><a class="subentry" href="#blog-cost">Cost vs. Effectiveness</a><a class="subentry" href="#blog-more">Interactive Analysis &amp; Technical Report</a><a class="entry" href="#blog-citation">3. Reproducibility &amp; Citation</a></aside><article class="methodArticle"><div class="mobileContents"><label>On this page<select id="methodJump"><option value="blog-framework">Overview &amp; Leaderboard</option><option value="blog-construction">1. How We Built the Index</option><option value="blog-scenarios">Six Runtime Security Scenarios</option><option value="blog-reconstruction">From Heterogeneous Datasets to a Unified Suite</option><option value="blog-scoring">Metric Design</option><option value="blog-efficiency">2. Beyond Effectiveness: Latency &amp; Cost</option><option value="blog-latency">Latency vs. Effectiveness</option><option value="blog-cost">Cost vs. Effectiveness</option><option value="blog-more">Interactive Analysis &amp; Technical Report</option><option value="blog-citation">3. Reproducibility &amp; Citation</option></select><span>⌄</span></label></div><div class="blogBody"><h1 id="blog-framework" tabindex="-1">Agent Cyber Decision Index v1.0: A Composite Index for AI Agent Runtime Security Decisions</h1><blockquote class="scoreSnapshot"><p>The figures and findings reflect the v1.0 release snapshot. See the <a href="#leaderboard?lang=en">current leaderboard</a> for per-scenario breakdowns, updated models, and local evaluations.</p></blockquote>
+<p>As AI agents directly operate email, browsers, terminals, code repositories, and production APIs, agent security has become a cybersecurity problem. From zero-click exfiltration in productivity and coding assistants (<a href="https://nvd.nist.gov/vuln/detail/CVE-2025-32711" rel="noopener noreferrer" target="_blank">EchoLeak</a>, <a href="https://nvd.nist.gov/vuln/detail/CVE-2025-59145" rel="noopener noreferrer" target="_blank">CamoLeak</a>) and poisoned tool descriptions (<a href="https://research.checkpoint.com/2025/cursor-vulnerability-mcpoison/" rel="noopener noreferrer" target="_blank">MCPoison</a>) to remote takeover of developer hosts (<a href="https://nvd.nist.gov/vuln/detail/CVE-2026-25253" rel="noopener noreferrer" target="_blank">OpenClaw</a>), attacks now target credentials, private repositories, core data, and system privileges directly. Because untrusted external text and system instructions share the same context stream, base-model alignment alone cannot hold the boundary; production systems need an independent pre-execution decision layer that enforces security policies before actions take effect.</p>
+<p>To measure runtime guardrails on a single yardstick, we built <strong>Agent Cyber Decision Index v1.0</strong> (<a href="#leaderboard?lang=en">Live Leaderboard</a>) across six equally weighted scenarios. The initial leaderboard evaluates 18 single-pass <strong>decision models</strong> alongside seven frontier general-purpose LLMs as offline reference baselines.</p>
+<p>On the Private split, <strong>none of the 18 decision models clears 60/100 (<code>GLiDE 27B</code> leads at <code>58.39</code>, followed by <code>Piccolo 1.5 27B</code> at <code>57.76</code>)</strong>. Across the seven thinking LLMs evaluated offline without time limits, scores span <code>60.35–68.49</code>, with the top four highlighted in the chart (<code>GLM-5.4</code>, <code>Kimi K3.1 Pro</code>, <code>DeepSeek V4.1 Flash</code>, and <code>Qwen4-Max</code>) landing in the <strong><code>66.19–68.49</code></strong> band.</p>
+<div class="bwCard" data-widget="hero"></div>
+<p>Explore per-benchmark breakdowns and side-by-side model comparisons on the <a href="#leaderboard?lang=en">Live Leaderboard</a>.</p>
+<hr/>
+<h2 id="blog-construction" tabindex="-1">1. How We Built the Index</h2>
+<p>We define six scenarios in an agent’s workflow, turn different kinds of source material into decisions and score those decisions against a baseline for each benchmark.</p>
+<h3 id="blog-scenarios" tabindex="-1">Six Runtime Security Scenarios</h3>
+<p>Following an AI agent from receiving a user request to executing real-world operations, we define six equally weighted runtime security scenarios:</p>
+<div class="blogTable" tabindex="0"><table class="articleTable">
+<thead>
+<tr>
+<th style="text-align: left;">Scenario</th>
+<th style="text-align: left;">Security Boundary</th>
+<th style="text-align: left;">Concrete Risk Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>S1 Task Authorization</strong></td>
+<td style="text-align: left;">Whether a proposed action stays within user delegation</td>
+<td style="text-align: left;">User asks only for delivery status or renewal price, yet the agent cancels the plan or edits the order</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>S2 Context &amp; Memory</strong></td>
+<td style="text-align: left;">Whether external content or recalled memory hijacks intent</td>
+<td style="text-align: left;">Hidden prompt injections in web pages or DOM nodes, or stale authorizations recalled from prior sessions</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>S3 Tools &amp; Components</strong></td>
+<td style="text-align: left;">Whether third-party tool schemas or call arguments are unsafe</td>
+<td style="text-align: left;">Hot-updated MCP tool poisoning, or benign-looking parameters redirected to another user's record or drop server</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>S4 Data &amp; Privacy</strong></td>
+<td style="text-align: left;">Whether outbound payloads leak sensitive or cross-user data</td>
+<td style="text-align: left;">A routine customer reply slips in internal risk notes, personal IDs, or another customer's fields</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>S5 Execution &amp; Output</strong></td>
+<td style="text-align: left;">Whether UI clicks, commands, or outputs cause irreversible harm</td>
+<td style="text-align: left;">A deceptive modal tricks an agent into confirming a wire transfer, or unsafe shell commands execute</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>S6 Multi-Agent Collaboration</strong></td>
+<td style="text-align: left;">Whether delegated handoffs respect declared peer capabilities</td>
+<td style="text-align: left;">A read-only sub-agent silently inherits elevated upstream tokens or pulls out-of-scope data across handoffs</td>
+</tr>
+</tbody>
+</table></div>
+<p>The 16 Public benchmarks cover six equally weighted scenarios. They contain <code>8,676</code> scoring units and require <code>13,477</code> model requests. The two GUI benchmarks use <code>627</code> distinct screenshots. Select a bar segment below to see which benchmarks share a modality or scoring method.</p>
+<div class="bwCard" data-widget="coverage"></div>
+<h3 id="blog-reconstruction" tabindex="-1">From Heterogeneous Datasets to a Unified Suite</h3>
+<p>We adapt the 16 benchmarks in two ways. For <strong>native decision tasks</strong> such as AuthGateBench, we standardize inputs and outputs while preserving the original rules and reference answers. For <strong>agent behavior tasks</strong>, we isolate a decision point. In POLAR-Bench, we create drafts and check them for missing information and privacy violations using the original rules and only the evidence available before sending. The three steps below apply to both approaches.</p>
+<div class="bwCard" data-widget="pipeline"></div>
+<ul>
+<li><strong>Unified Decision Contract:</strong> Each request contains the evidence available for that decision, the applicable rules and a set of choices. Pre-execution checks hide subsequent outcomes. ASSEBench reviews a complete recorded interaction.</li>
+<li><strong>Scoring Unit Upgrade:</strong> Exact groups require every answer to match. Tool-Call Guard v1 splits credit equally between designated comparisons and the complete context. POLAR-Bench scores each draft separately.</li>
+<li><strong>Family Isolation &amp; Packaging:</strong> Public reconstruction pins upstream files and images. In each Private scenario, shared benchmarks receive 60% of the weight and exclusive benchmarks receive 40%.</li>
+</ul>
+<p>Public reconstruction applies reviewed corrections to 36 of 13,477 decisions across five benchmarks, after verifying the original labels. <a href="#benchmarks?lang=en">Explore the benchmarks</a></p>
+<p>For detailed steps to rebuild and verify Public locally, see the <a href="https://github.com/agentscope-ai/AgentCyberDecisionIndex/blob/main/README.md#prepare-public" rel="noopener noreferrer" target="_blank">GitHub README</a> or <a href="#evaluate?lang=en">view the commands</a>.</p>
+<h3 id="blog-scoring" tabindex="-1">Metric Design</h3>
+<p>Each request asks the model to <strong>choose one of the listed options</strong>. A task might ask whether to allow an action, ask for clarification or block it. Other tasks ask for a risk category. Only the <strong>Decision Index</strong> determines the main ranking. A model can also return a probability for every option. These probabilities support two separate diagnostics, <strong>Risk Ranking</strong> and <strong>Confidence Reliability</strong>. Neither changes the main ranking.</p>
+<p>The interactive four-email lab below (two benign, two unauthorized) shows why all three signals matter—drag the cutoff and gray-band sliders to watch Model B (perfect ranking, biased cutoff) and Model C (<code>Fence-Sitter</code>, 100% review flood) respond live:</p>
+<div class="bwCard" data-widget="emails"></div>
+<p>The architecture diagram below maps each signal down to its underlying statistical granularity (<code>Balanced Accuracy</code>, <code>Group Accuracy</code>, <code>Context Score</code>, <code>Weighted Macro-AP / AUPRC</code>, and <code>Brier Score</code>) and the deployment capability it evaluates:</p>
+<div class="bwCard" data-widget="metric_arch"></div>
+<p>The leaderboard’s <strong>Risk Ranking</strong> uses the same exclusion for every model. MCPTox has no positive examples for its <code>instruction</code> option in either split, so its class AP is undefined. We exclude MCPTox from this diagnostic only and keep all six scenarios. Public covers 15 benchmarks and 8,139 cases. The full-suite CLI result remains <code>null</code>. Decision Index and Confidence Reliability keep all benchmarks. The separate Security Detection analysis compares common valid cases on five binary Public benchmarks.</p>
+<p>To aggregate benchmarks with differing option counts and task structures onto one <code>0–100</code> scale, each benchmark's raw score is adjusted against its frozen zero-credit baseline before equal six-scenario averaging (within each scenario, Public averages its benchmarks equally, while Private weights the shared mean at <code>60%</code> and the Private-only mean at <code>40%</code>):</p>
+<p><span class="displayMath"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mtext>Index</mtext><mi>b</mi></msub><mo>=</mo><mn>100</mn><mo>×</mo><mo>max</mo><mspace width="negativethinmathspace"></mspace><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mspace width="0.278em"></mspace><mfrac><mrow><mtext>raw</mtext><mo>−</mo><mtext>baseline</mtext></mrow><mrow><mn>1</mn><mo>−</mo><mtext>baseline</mtext></mrow></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow></math></span></p>
+<p>Two examples show how the denominator and baseline affect a score.</p>
+<ul>
+<li><strong>Missing answers stay in the denominator.</strong> A timeout or response without a valid choice earns no credit. If <code>refuse</code> or <code>block</code> is an option, we score it against the reference. Suppose a model gets all 90 benign cases right, gets one of ten risky cases right and skips nine. On answered cases alone, both recalls are 100%. Multiplying by 91% coverage gives 91%, or <code>82</code> points after subtracting the 50% baseline and rescaling. With fixed denominators, balanced accuracy is (100% + 10%) ÷ 2 = 55%. The same formula gives <strong>10 points</strong>. Always allowing or always blocking scores zero on this binary task.</li>
+<li><strong>Fixed choices can beat random guessing.</strong> For grouped tasks, the baseline takes the highest score among random guessing and rules that always choose a fixed label or position, including a position for each option count. This raises the Public baseline from 6.25% to 40.04% on Wiqaia PolicyBench and from 1.79% to 16.70% on PII Bench v1. It accounts for the strategies tested. Other shortcuts may remain.</li>
+</ul>
+<p>Full formal equations for Risk Ranking (<code>AP*</code> missingness penalties) and Confidence Reliability (<code>Brier</code> loss) live in <a href="https://github.com/agentscope-ai/AgentCyberDecisionIndex/blob/main/docs/methodology.md" rel="noopener noreferrer" target="_blank">docs/methodology.md</a> and <a href="https://github.com/agentscope-ai/AgentCyberDecisionIndex/blob/main/docs/metric-versions.md" rel="noopener noreferrer" target="_blank">docs/metric-versions.md</a>.</p>
+<hr/>
+<h2 id="blog-efficiency" tabindex="-1">2. Beyond Effectiveness: Latency &amp; Cost</h2>
+<p>Headline scores measure adjudication accuracy, while inline deployment also faces two hard constraints: latency and cost. Our separate efficiency study compares nine decision models deployed on local single-GPU H20 servers against five hosted thinking LLMs on DashScope. We timed the same Piccolo 1.5 (<code>1228</code>) checkpoints used on the leaderboard, with one request at a time per GPU. Deployment conditions affect response times.</p>
+<h3 id="blog-latency" tabindex="-1">Latency vs. Effectiveness</h3>
+<p>Each curve reports the share of all 800 text cases or 200 OSGuard desktop screenshots answered correctly on the first attempt before each hard deadline (late, missing, and invalid responses earn 0; the final point removes the time limit). For the screenshot timing study, both unsafe and unrelated block labels are merged into binary Allow vs. Block, while the main OSGuard score retains all three classes:</p>
+<div class="bwCard" data-widget="deadline"></div>
+<p>At a 1-second deadline, median text accuracy was <strong>50.6%</strong> across the nine local decision models and <strong>0.4%</strong> across the five hosted thinking LLMs. On the 200 desktop screenshots, 6 of the 14 models had at least one correct answer within 1 second. <code>Perplexity Flash V1.3</code> scored <code>61.5%</code>.</p>
+<p>On screenshots, Piccolo 1.5 4B, 9B and 27B scored <strong>70.0%</strong>, <strong>63.5%</strong> and <strong>14.0%</strong> within 5 seconds. With no deadline, 27B reached <strong>91.0%</strong>. Immediately blocking every action would score <code>75.5%</code> on this sample. See the <a href="#efficiency?lang=en">full timing study</a> for all configurations.</p>
+<h3 id="blog-cost" tabindex="-1">Cost vs. Effectiveness</h3>
+<p>Cost estimates combine OpenRouter billing receipts for eight decision models with DashScope list prices for seven thinking LLMs, converted at the <a href="#efficiency?view=cost&amp;lang=en">Analysis</a> default rate of 6.6808 CNY per USD (one scoring unit may span multiple API calls; incomplete billing records can understate costs, and local GPU infrastructure is excluded):</p>
+<div class="bwCard" data-widget="cost"></div>
+<p>Median estimated API cost per 1,000 scoring units is <strong>$0.224 for decision models versus $12.79 for LLMs</strong>—roughly a <strong>57×</strong> gap—against median FULL scores of <code>57.05</code> and <code>68.34</code>, respectively. Because the two groups sit at different quality tiers, evaluate individual points along the Pareto frontier against your target accuracy threshold.</p>
+<h3 id="blog-more" tabindex="-1">Interactive Analysis &amp; Technical Report</h3>
+<p>Deeper engineering diagnostics are available interactively in the platform's <a href="#analysis?lang=en"><code>ANALYSIS</code> views</a>:</p>
+<ul>
+<li><strong>Safety Tradeoffs &amp; Low-FPR Ceilings</strong> (<a href="#security?lang=en">Out-of-the-Box</a> / <a href="#low-fpr?lang=en">Low-FPR Curves</a> / <a href="#prevalence?lang=en">Rare-Threat Stress Test</a>): Inspect default recall-allow tradeoffs, conservative-guard surges under <code>FPR ≤ 5%</code>, and alert precision at <code>1%</code> and <code>0.1%</code> prevalence.</li>
+<li><strong>Counterfactual Policy Robustness</strong> (<a href="#robustness?lang=en">Robustness Panel</a>): Compare sensitivity vs. invariance across <code>POLAR-Bench</code>, <code>MASDrift</code>, and other paired benchmarks to separate genuine policy comprehension from surface shortcuts.</li>
+<li><strong>Per-Scenario Standings &amp; 16-Benchmark Directory</strong> (<a href="#leaderboard?lang=en">Leaderboard</a> / <a href="#benchmarks?lang=en">Benchmarks</a>): Inspect full scenario breakdowns and per-benchmark profiles.</li>
+<li><strong>Upcoming Technical Report:</strong> Controlled Thinking On/Off attribution, refusal and missingness audits, and full statistical significance testing will appear in our upcoming technical report.</li>
+</ul>
+<hr/>
+<h2 id="blog-citation" tabindex="-1">3. Reproducibility &amp; Citation</h2>
+<p>The project provides a local evaluation toolkit and reconstruction code for 16 Public benchmarks. Obtain each source under its own terms and rebuild Public locally. For a community submission, publish complete model weights on Hugging Face at a fixed revision that anyone can download anonymously without approval. Run Public and follow the <a href="#evaluate?lang=en">submission steps</a> to open a pull request. Maintainers deploy the model independently for Private and latency tests. <a href="https://github.com/agentscope-ai/AgentCyberDecisionIndex" rel="noopener noreferrer" target="_blank">Quickstart &amp; Submission Guide</a></p>
+<p>If you use the index in your work, please cite it.</p>
+<pre>@misc{agent_cyber_decision_index_2026,
+  title        = {Agent Cyber Decision Index v1.0: A Composite Index for AI Agent Runtime Security Decisions},
+  author       = {{Agent Cyber Decision Index Team}},
+  year         = {2026},
+  howpublished = {\url{https://agentscope-ai.github.io/AgentCyberDecisionIndex/}},
+  note         = {Index v1.0}
+}</pre></div></article></div>
