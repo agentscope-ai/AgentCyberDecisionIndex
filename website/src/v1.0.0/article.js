@@ -35,18 +35,32 @@ function bwPlaceTip(stage,tip,x,y){
 function mountHeroWidget(host){
  const priv=D.private.models, pubMap=Object.fromEntries(D.public.models.map(m=>[m.id,m]))
  const dims=[{k:'all',lbl:t('Overall','综合总榜')},...keys.map((k,i)=>({k,lbl:`S${i+1} ${t(areaEN[i].split(' ')[0],areaZH[i])}`}))]
+ // Overall, rounded reference scores only. The decision-model roster remains separate.
+ const references=[
+  [t('Zhipu','智谱'),'GLM-5.4',68.49],
+  [t('Moonshot AI','月之暗面'),'Kimi K3.1 Pro',68.11],
+  ['DeepSeek','DeepSeek V4.1 Flash',66.44],
+  [t('Alibaba','阿里'),'Qwen4-Max',66.19]
+ ]
+ const scores=references.map(r=>r[2]), low=Math.min(...scores), high=Math.max(...scores)
+ const range=low.toFixed(2)+'–'+high.toFixed(2)
  let dim='all', showBand=true
  host.innerHTML=`<div class="bwHead"><h4 class="bwTitle">${t('Agent Cyber Decision Index v1.0 Leaderboard','Agent Cyber Decision Index v1.0 综合总榜')}</h4>
  <p class="bwSub">${t(`Click a scenario to re-rank all ${priv.length} online decision models; hover any bar for 6-scenario scores or click for full details`,`点击切换场景实时重排 ${priv.length} 款在线决策模型；悬停查看六场景明细，点击打开完整档案`)}</p></div>
  <div class="bwBar"><div class="bwSeg" role="group">${dims.map(d=>`<button type="button" data-dim="${d.k}" aria-pressed="${d.k===dim}">${d.lbl}</button>`).join('')}</div>
- <button type="button" class="bwPill" data-band aria-pressed="true"><span class="bwDot" style="background:#b4531d"></span>${t('Top 4 of 7 offline LLMs (66.19–68.49)','7 款离线思考基模前四名 (66.19–68.49)')}</button></div>
+ <button type="button" class="bwPill" data-band aria-pressed="true" aria-controls="bwReferences"><span class="bwDot" style="background:#b4531d"></span>${t('Offline references','离线基模参照')} · ${range}</button></div>
+ <div id="bwReferences" class="bwRefs">
+ <div class="bwRefTitle">${t('Best tested LLM per provider · Private overall score','各厂商本轮最高分基模 · Private 总分')}</div>
+ <dl>${references.map(([provider,name,score])=>`<div><dt><span>${provider}</span>${name}</dt><dd>${score.toFixed(2)}</dd></div>`).join('')}</dl>
+ </div>
  <div class="bwStage"><svg></svg><div class="bwTip" role="tooltip"></div></div>
  <div class="bwFoot"><span data-stat></span><span>${t('Solid bars = Private · Open circles = Public','实心条 = Private 集合 · 空心圆 = Public 参考分')}</span></div>`
  const svg=host.querySelector('svg'), tip=host.querySelector('.bwTip'), stage=host.querySelector('.bwStage'), stat=host.querySelector('[data-stat]'), bandBtn=host.querySelector('[data-band]')
  function val(m,d){return d==='all'?m.index:m.scenes[d]}
  function render(){
   host.querySelectorAll('[data-dim]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.dim===dim)))
-  bandBtn.style.visibility=dim==='all'?'visible':'hidden'
+  bandBtn.hidden=dim!=='all'
+  host.querySelector('#bwReferences').hidden=dim!=='all'||!showBand
   bandBtn.setAttribute('aria-pressed',String(showBand))
   const rows=[...priv].sort((a,b)=>val(b,dim)-val(a,dim))
   const W=780, left=188, right=754, top=14, rowH=25, H=top+rows.length*rowH+32
@@ -63,11 +77,11 @@ function mountHeroWidget(host){
    g+=`<line x1="${x60}" y1="${top-4}" x2="${x60}" y2="${H-28}" stroke="#b23965" stroke-dasharray="4 3" stroke-width="1.2" opacity=".78"/>`
    g+=`<text x="${x60-5}" y="${H-34}" text-anchor="end" fill="#b23965" font-size="10.5">${t('60-pt mark','60 分线')}</text>`
    if(showBand){
-    const x1=X(66.19), x2=X(68.49)
+    const x1=X(low), x2=X(high)
     g+=`<rect x="${x1}" y="${top-4}" width="${x2-x1}" height="${H-28-(top-4)}" fill="#b4531d" opacity=".10"/>`
     g+=`<line x1="${x1}" y1="${top-4}" x2="${x1}" y2="${H-28}" stroke="#b4531d" stroke-dasharray="3 3" stroke-width=".9" opacity=".55"/>`
     g+=`<line x1="${x2}" y1="${top-4}" x2="${x2}" y2="${H-28}" stroke="#b4531d" stroke-dasharray="3 3" stroke-width=".9" opacity=".55"/>`
-    g+=`<text x="${x2+6}" y="${top+110}" fill="#b4531d" font-size="10.5" font-weight="500">${t('Offline LLMs · Top 4','离线基模前四名')}</text><text x="${x2+6}" y="${top+124}" fill="#b4531d" font-size="10.5">66.19–68.49</text>`
+    g+=`<text x="${x2+6}" y="${top+110}" fill="#b4531d" font-size="10.5" font-weight="500">${t('LLM references','基模参照区间')}</text><text x="${x2+6}" y="${top+124}" fill="#b4531d" font-size="10.5">${range}</text>`
    }
    g+=`<line x1="${left}" y1="${top+9*rowH-2}" x2="${right}" y2="${top+9*rowH-2}" stroke="#eceae4" stroke-width="1.1"/>`
   }

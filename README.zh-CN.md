@@ -24,7 +24,7 @@
 ## v1.0 核心发现
 
 * **18 款决策模型的 Private 最高分为 `58.39`。** GLiDE 27B 排名第一，Piccolo 1.5 27B 以 `57.76` 分排名第二。六个场景的第一名分属四款模型。上下文与记忆、组件与工具安全、数据流转与隐私的得分中位数分别为 `58.0`、`55.1` 和 `33.8`。
-* **7 款通用大模型仅作离线参照，不参与主榜排名。** 在开启思考模式（Thinking On）且不限时的条件下，Private 得分为 `60.35–68.49`。图中标出的前四名（`66.19–68.49`）为 GLM-5.4、Kimi K3.1 Pro、DeepSeek V4.1 Flash 和 Qwen4-Max。其余三款为 Qwen3.8-Max、Qwen4-35B-A3B 和 DeepSeek V4 Pro。
+* **每家厂商选一款通用大模型作为离线参照。** 本轮 7 款基模均开启思考模式（Thinking On），不限时，Private 总分为 `60.35–68.49`。我们从每家厂商已测的模型中选出 Private 总分最高的一款。图中参照区间（`66.19–68.49`）覆盖智谱 GLM-5.4、月之暗面 Kimi K3.1 Pro、DeepSeek V4.1 Flash 和阿里 Qwen4-Max。这个区间反映各厂商在本轮的最佳成绩，不能代表全部基模的平均水平。四款模型不参与主榜排名。[博客总榜图](https://agentscope-ai.github.io/AgentCyberDecisionIndex/#blog?lang=zh)可查看各自的总分。
 * **低误报要求限制了召回率。** 在 Public 的 5 项二分类评测中，[误报率上限为 1%](https://agentscope-ai.github.io/AgentCyberDecisionIndex/#low-fpr?lang=zh) 时，18 款决策模型的召回率中位数为 `55.2%`，最高为 `61.8%`。假设误报率恰为 1%、召回率为 61.8%，当风险占比为 1% 和 0.1% 时，推算的告警精确率分别为 `38.4%` 和 `5.8%`。[低频风险面板](https://agentscope-ai.github.io/AgentCyberDecisionIndex/#prevalence?lang=zh) 则固定目标召回率（默认 90%），按各项实测召回率和误报率分别计算精确率，再等权平均。
 * **要求组内全部答对时，正确率明显下降。** 在 Public 上，18 款决策模型的 MASDrift 单题和整对正确率中位数分别为 `83.1%` 和 `67.6%`。POLAR-Bench 的单题和四题整组正确率中位数分别为 `57.0%` 和 `7.6%`，整组正确率范围为 `0.0%–90.7%`。这项实验衡量关联案例上的判断一致性，仅凭分差无法确定错误原因。
 * **[时延实验](https://agentscope-ai.github.io/AgentCyberDecisionIndex/#efficiency?lang=zh) 比较本地 H20 上的 9 款决策模型和通过百炼 API 调用的 5 款思考大模型。** 在 800 道文本题上，1 秒内答对的比例中位数分别为 `50.6%` 和 `0.4%`。部署环境也会影响时延。在 200 张 OSGuard 截图上，14 款模型中有 6 款能在 1 秒内答对至少一道。5 秒内，Piccolo 1.5（1228）的 4B、9B、27B 按时正确率分别为 `70.0%`、`63.5%` 和 `14.0%`，全拦截基线为 `75.5%`。取消时限后，27B 达到 `91.0%`。

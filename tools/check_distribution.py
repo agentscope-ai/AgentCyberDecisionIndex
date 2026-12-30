@@ -69,10 +69,10 @@ CASES = {"units.json", "results.json", "pre-ex.json", "annotation_meta_data.json
 # Reviewed promotional README figures allowed only in source snapshots (never in wheels).
 README_ASSETS = {
     "docs/assets/fig00_hero_leaderboard_v10.svg": (
-        "adaf9621f50291b69fb0f96846f92c7ce9b4914892aee4b3a31462dfcffd9241"
+        "e7e147cc4b9c12d9548ac966c0ea3137c4993c6f44bd4b15db254bd76c32fc86"
     ),
     "docs/assets/fig00_hero_leaderboard_v10_en.svg": (
-        "6a14c25f2614d6647858ab5bf47ff7f86147998abb03735324804360550fd1d3"
+        "8be23cb2d518176bb117ab7b278df882205b6a9ac97b24bc22005e6bd5a2c118"
     ),
 }
 
